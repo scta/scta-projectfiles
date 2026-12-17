@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/scta/edf-schema/master/src/projectfile.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><listofFileNames>
+  <header>
+    <authorName>Francisco de Vitoria</authorName>
+    <commentaryName>Relectio de augmento caritatis et diminutione</commentaryName>
+    <commentaryid>fvrdac</commentaryid>
+    <commentaryslug>fvrdac</commentaryslug>
+    <alias>vitoriaDeAugmentoCaritatis</alias>
+    <authorUri>http://scta.info/resource/per-mldc0q</authorUri>
+    <parentWorkGroup>http://scta.info/resource/uncategorized</parentWorkGroup>
+    <questionListSource/>
+    <questionListOriginalEditor/>
+    <questionListEncoder>Jeffrey C. Witt</questionListEncoder>
+    <gitRepoBase type="toplevel">https://github.com/scta-texts/</gitRepoBase>
+    <hasWitnesses>
+      <witness id="cod-b14p03">
+        <slug>cod-b14p03</slug>
+        <title>Douai, 1615 (in Báñez, Vol. 3)</title>
+        <initial>cod-b14p03</initial>
+      </witness>
+    </hasWitnesses>
+  </header>
+  <div id="body">
+    <head>Relectio de augmento caritatis et diminutione</head>
+    <item id="fvrdac-a2w9cd" alias="fvrdac-relectio">
+      <fileName filestem="fvrdac-a2w9cd"/>
+      <title>Relectio</title>
+      <questionTitle>De augmento caritatis et diminutione</questionTitle>
+      <hasWitnesses>
+        <witness ref="#cod-b14p03">
+          <folio>388</folio>
+          <folio>389</folio>
+          <folio>390</folio>
+          <folio>391</folio>
+          <folio>392</folio>
+          <folio>393</folio>
+          <folio>394</folio>
+          <folio>395</folio>
+          <folio>396</folio>
+          <folio>397</folio>
+          <folio>398</folio>
+        </witness>
+      </hasWitnesses>
+    </item>
+  </div>
+</listofFileNames>
