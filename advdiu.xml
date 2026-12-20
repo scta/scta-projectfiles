@@ -1,0 +1,4473 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/scta/edf-schema/master/src/projectfile.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><listofFileNames>
+  <header>
+    <authorName>Andreas de Vega</authorName>
+    <commentaryName>De iustificatione doctrina universa</commentaryName>
+    <commentaryid>advdiu</commentaryid>
+    <commentaryslug>advdiu</commentaryslug>
+    <alias>vegaDeIustificatione</alias>
+    <authorUri>http://scta.info/resource/per-vg4dra</authorUri>
+    <parentWorkGroup>http://scta.info/resource/uncategorized</parentWorkGroup>
+    <questionListSource/>
+    <questionListOriginalEditor/>
+    <questionListEncoder>Jeffrey C. Witt</questionListEncoder>
+    <gitRepoBase type="toplevel">https://github.com/scta-texts/</gitRepoBase>
+    <hasWitnesses>
+      <witness id="cod-v72idu">
+        <slug>cod-v72idu</slug>
+        <title>Cologne, 1572</title>
+        <initial>cod-v72idu</initial>
+      </witness>
+    </hasWitnesses>
+  </header>
+  <div id="body">
+    <head>De iustificatione doctrina universa</head>
+    <item id="advdiu-a106oc" alias="advdiu-epist">
+      <fileName filestem="advdiu-a106oc"/>
+      <title>Epistola dedicatoria</title>
+      <questionTitle>Ad Petrum Paccaecum cardinalem</questionTitle>
+      <hasWitnesses>
+        <witness ref="#cod-v72idu">
+          <folio>1</folio>
+          <folio>2</folio>
+          <folio>3</folio>
+        </witness>
+      </hasWitnesses>
+    </item>
+    <item id="advdiu-a11c09" alias="advdiu-praef">
+      <fileName filestem="advdiu-a11c09"/>
+      <title>Praefatio</title>
+      <questionTitle>Ad lectorem</questionTitle>
+      <hasWitnesses>
+        <witness ref="#cod-v72idu">
+          <folio>4</folio>
+        </witness>
+      </hasWitnesses>
+    </item>
+    <div id="advdiu-a11vm0" alias="advdiu-l1" type="liber1">
+      <head>Liber 1</head>
+      <questionTitle>De authoritate et utilitate decreti Tridentinae synodi de iustificatione</questionTitle>
+      <item id="advdiu-a12f7r" alias="advdiu-l1prae">
+        <fileName filestem="advdiu-a12f7r"/>
+        <title>Prooemium</title>
+        <questionTitle/>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>5</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a144p0" alias="advdiu-l1c1">
+        <fileName filestem="advdiu-a144p0"/>
+        <title>Caput 1</title>
+        <questionTitle>Summa prooemii</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>5</folio>
+            <folio>6</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a153g0" alias="advdiu-l1c2">
+        <fileName filestem="advdiu-a153g0"/>
+        <title>Caput 2</title>
+        <questionTitle>De causa potissima quae et olim et nunc patres Ecclesiae coegit in concilia</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>6</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a15s3t" alias="advdiu-l1c3">
+        <fileName filestem="advdiu-a15s3t"/>
+        <title>Caput 3</title>
+        <questionTitle>De erroribus novae doctrinae de iustificatione traditae a Lutheranis, Anabaptistis et Protestantibus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>6</folio>
+            <folio>7</folio>
+            <folio>8</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a160ka" alias="advdiu-l1c4">
+        <fileName filestem="advdiu-a160ka"/>
+        <title>Caput 4</title>
+        <questionTitle>De triplici causa finali conciliorum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>8</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a17bho" alias="advdiu-l1c5">
+        <fileName filestem="advdiu-a17bho"/>
+        <title>Caput 5</title>
+        <questionTitle>De auctoritate synodi Tridentinae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>8</folio>
+            <folio>9</folio>
+            <folio>10</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a17s3v" alias="advdiu-l1c6">
+        <fileName filestem="advdiu-a17s3v"/>
+        <title>Caput 6</title>
+        <questionTitle>De qualitate doctrinae huius decreti</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>10</folio>
+            <folio>11</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a18187" alias="advdiu-l1c7">
+        <fileName filestem="advdiu-a18187"/>
+        <title>Caput 7</title>
+        <questionTitle>De commendatione et descriptione Tridenti</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>11</folio>
+            <folio>12</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+    </div>
+    <div id="advdiu-a18qc9" alias="advdiu-l2" type="liber2">
+      <head>Liber 2</head>
+      <questionTitle>De naturae ac legis imbecillitate</questionTitle>
+      <item id="advdiu-a19fgc" alias="advdiu-l2prae">
+        <fileName filestem="advdiu-a19fgc"/>
+        <title>Prologus</title>
+        <questionTitle/>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>13</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a19nch" alias="advdiu-l2c1">
+        <fileName filestem="advdiu-a19nch"/>
+        <title>Caput 1</title>
+        <questionTitle>De divisione decreti et huius primi capituli sententia</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>13</folio>
+            <folio>14</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1b7rd" alias="advdiu-l2c2">
+        <fileName filestem="advdiu-a1b7rd"/>
+        <title>Caput 2</title>
+        <questionTitle>Declarantur quattuor priora incommoda quae per peccatum Adae incurrimus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>14</folio>
+            <folio>15</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1bw61" alias="advdiu-l2c3">
+        <fileName filestem="advdiu-a1bw61"/>
+        <title>Caput 3</title>
+        <questionTitle>Quod omnes homines constituti fuerint sub potestate daemonis propter peccatum Adae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>15</folio>
+            <folio>16</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1dgzf" alias="advdiu-l2c4">
+        <fileName filestem="advdiu-a1dgzf"/>
+        <title>Caput 4</title>
+        <questionTitle>Explicatur duplex potestas quam daemon in hominem acquisivit per peccatum, et quod neutram ei in totum abstulerit Christus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>16</folio>
+            <folio>17</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1eoah" alias="advdiu-l2c5">
+        <fileName filestem="advdiu-a1eoah"/>
+        <title>Caput 5</title>
+        <questionTitle>Quod non habuerit daemon potestatem aliquam supra electos qui erant in sinu Abrahae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>17</folio>
+            <folio>18</folio>
+            <folio>19</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1fyt0" alias="advdiu-l2c6">
+        <fileName filestem="advdiu-a1fyt0"/>
+        <title>Caput 6</title>
+        <questionTitle>De sexto incommodo secuto ex peccato Adae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>19</folio>
+            <folio>20</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1gpgv" alias="advdiu-l2c7">
+        <fileName filestem="advdiu-a1gpgv"/>
+        <title>Caput 7</title>
+        <questionTitle>Inefficaces esse naturae vires ad liberandum a malis ex peccato Adae contractis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>20</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1hdx8" alias="advdiu-l2c8">
+        <fileName filestem="advdiu-a1hdx8"/>
+        <title>Caput 8</title>
+        <questionTitle>De legis Mosaicae insufficientia ad iustificationem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>20</folio>
+            <folio>21</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1icmx" alias="advdiu-l2c9">
+        <fileName filestem="advdiu-a1icmx"/>
+        <title>Caput 9</title>
+        <questionTitle>Diluitur obiectio apparens contra assertam infirmitatem legis veteris</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>21</folio>
+            <folio>22</folio>
+            <folio>23</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1ii46" alias="advdiu-l2c10">
+        <fileName filestem="advdiu-a1ii46"/>
+        <title>Caput 10</title>
+        <questionTitle>De attenuatione liberi nostri arbitrii per peccatum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>23</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1jzuv" alias="advdiu-l2c11">
+        <fileName filestem="advdiu-a1jzuv"/>
+        <title>Caput 11</title>
+        <questionTitle>Quantum et quousque debilitatae fuerint vires nostri arbitrii per peccatum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>24</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1l904" alias="advdiu-l2c12">
+        <fileName filestem="advdiu-a1l904"/>
+        <title>Caput 12</title>
+        <questionTitle>De erroribus libero arbitrio adversantium et de auctoribus illud defendentibus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>24</folio>
+            <folio>25</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1lhrs" alias="advdiu-l2c13">
+        <fileName filestem="advdiu-a1lhrs"/>
+        <title>Caput 13</title>
+        <questionTitle>Probatur libertas arbitrii nostri ex Scriptura</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>25</folio>
+            <folio>26</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1mdz4" alias="advdiu-l2c14">
+        <fileName filestem="advdiu-a1mdz4"/>
+        <title>Caput 14</title>
+        <questionTitle>Confirmatur libertas arbitrii ex testimonio Ecclesiae Catholicae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>26</folio>
+            <folio>27</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1o90u" alias="advdiu-l2c15">
+        <fileName filestem="advdiu-a1o90u"/>
+        <title>Caput 15</title>
+        <questionTitle>Ex lumine naturali ostenditur libertas nostra</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>27</folio>
+            <folio>28</folio>
+            <folio>29</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1pe51" alias="advdiu-l2c16">
+        <fileName filestem="advdiu-a1pe51"/>
+        <title>Caput 16</title>
+        <questionTitle>Impugnantur tres quaedam mediae opiniones adversantes nostrae libertati</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>29</folio>
+            <folio>30</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1qkfw" alias="advdiu-l2c17">
+        <fileName filestem="advdiu-a1qkfw"/>
+        <title>Caput 17</title>
+        <questionTitle>Respondetur ad argumenta adversantium libertati nostrae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>30</folio>
+            <folio>31</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1rh3w" alias="advdiu-l2c18">
+        <fileName filestem="advdiu-a1rh3w"/>
+        <title>Caput 18</title>
+        <questionTitle>Aperitur via conciliandi Protestantes cum Catholicis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>32</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+    </div>
+    <div id="advdiu-a1se0n" alias="advdiu-l3" type="liber3">
+      <head>Liber 3</head>
+      <questionTitle>De dispensatione adventus Christi</questionTitle>
+      <item id="advdiu-a1taxf" alias="advdiu-l3prae">
+        <fileName filestem="advdiu-a1taxf"/>
+        <title>Prologus</title>
+        <questionTitle/>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>32</folio>
+            <folio>33</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1u5rk" alias="advdiu-l3c1">
+        <fileName filestem="advdiu-a1u5rk"/>
+        <title>Caput 1</title>
+        <questionTitle>Exprimitur sub compendio sententia patrum et indicantur causae adventus Filii Dei in carne</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>33</folio>
+            <folio>34</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1vdnb" alias="advdiu-l3c2">
+        <fileName filestem="advdiu-a1vdnb"/>
+        <title>Caput 2</title>
+        <questionTitle>Quod tempus hoc gratiae merito dicitur tempus plenitudinis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>34</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1wytk" alias="advdiu-l3c3">
+        <fileName filestem="advdiu-a1wytk"/>
+        <title>Caput 3</title>
+        <questionTitle>De causis dilationis adventus Filii Dei</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>34</folio>
+            <folio>35</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1y01g" alias="advdiu-l3c4">
+        <fileName filestem="advdiu-a1y01g"/>
+        <title>Caput 4</title>
+        <questionTitle>Quod aequalitas Filii cum Patre nihil praeiudicat missioni Filii</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>35</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a1zmfm" alias="advdiu-l3c5">
+        <fileName filestem="advdiu-a1zmfm"/>
+        <title>Caput 5</title>
+        <questionTitle>Potuisse aliter liberari, sed non convenientius</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>35</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a20qxd" alias="advdiu-l3c6">
+        <fileName filestem="advdiu-a20qxd"/>
+        <title>Caput 6</title>
+        <questionTitle>De prophetiis et promissionibus adventus Filii Dei</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>35</folio>
+            <folio>36</folio>
+            <folio>37</folio>
+            <folio>38</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+    </div>
+    <div id="advdiu-a21kae" alias="advdiu-l4" type="liber4">
+      <head>Liber 4</head>
+      <questionTitle>De dependentia iustificationis a Christo</questionTitle>
+      <item id="advdiu-a22dng" alias="advdiu-l4prae">
+        <fileName filestem="advdiu-a22dng"/>
+        <title>Praefatio</title>
+        <questionTitle/>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>38</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a22np0" alias="advdiu-l4c1">
+        <fileName filestem="advdiu-a22np0"/>
+        <title>Caput 1</title>
+        <questionTitle>De compendiaria et litterali capitis tertii expositione</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>39</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a23nrp" alias="advdiu-l4c2">
+        <fileName filestem="advdiu-a23nrp"/>
+        <title>Caput 2</title>
+        <questionTitle>De tribus praecipuis punctis quae possunt ex sententia patrum colligi</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>39</folio>
+            <folio>40</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a23t68" alias="advdiu-l4c3">
+        <fileName filestem="advdiu-a23t68"/>
+        <title>Caput 3</title>
+        <questionTitle>Neminem umquam iustificari potuisse nisi per Christi iustitiam</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>40</folio>
+            <folio>41</folio>
+            <folio>42</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a255hi" alias="advdiu-l4c4">
+        <fileName filestem="advdiu-a255hi"/>
+        <title>Caput 4</title>
+        <questionTitle>Quod iustitiae augmentum et perseverantia in ea et consecutio beatitudinis nulli contingat nisi propter merita Christi</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>42</folio>
+            <folio>43</folio>
+            <folio>44</folio>
+            <folio>45</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a25hyk" alias="advdiu-l4c5">
+        <fileName filestem="advdiu-a25hyk"/>
+        <title>Caput 5</title>
+        <questionTitle>Christus ratio omnium beneficiorum spiritalium quae hominibus collata sunt post lapsum Adae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>45</folio>
+            <folio>46</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a26qmt" alias="advdiu-l4c6">
+        <fileName filestem="advdiu-a26qmt"/>
+        <title>Caput 6</title>
+        <questionTitle>De tribus beneficiis ad iustificationem collatis nobis propter Christum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>46</folio>
+            <folio>47</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a28ihq" alias="advdiu-l4c7">
+        <fileName filestem="advdiu-a28ihq"/>
+        <title>Caput 7</title>
+        <questionTitle>Enodantur argumenta quibus probatur auxilia specialia ad iustificationem non semper conferri propter Christum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>47</folio>
+            <folio>48</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a29nh3" alias="advdiu-l4c8">
+        <fileName filestem="advdiu-a29nh3"/>
+        <title>Caput 8</title>
+        <questionTitle>De dependentia gratiae gratum facientis a Christi meritis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>48</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2bkap" alias="advdiu-l4c9">
+        <fileName filestem="advdiu-a2bkap"/>
+        <title>Caput 9</title>
+        <questionTitle>De argumentis contra dependentiam gratiae a meritis Christi</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>49</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2d2go" alias="advdiu-l4c10">
+        <fileName filestem="advdiu-a2d2go"/>
+        <title>Caput 10</title>
+        <questionTitle>Quomodo verum sit Christum mortuum esse pro omnibus, tametsi non omnibus prosit ipsius mors</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>49</folio>
+            <folio>50</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+    </div>
+    <div id="advdiu-a2d7af" alias="advdiu-l5" type="liber5">
+      <head>Liber 5</head>
+      <questionTitle>De descriptione iustificationis et necessitate baptismi</questionTitle>
+      <item id="advdiu-a2dc46" alias="advdiu-l5prae">
+        <fileName filestem="advdiu-a2dc46"/>
+        <title>Praefatio</title>
+        <questionTitle/>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>50</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2dw3h" alias="advdiu-l5c1">
+        <fileName filestem="advdiu-a2dw3h"/>
+        <title>Caput 1</title>
+        <questionTitle>Brevis quaedam capitis 4 declaratio</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>50</folio>
+            <folio>51</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2f00e" alias="advdiu-l5c2">
+        <fileName filestem="advdiu-a2f00e"/>
+        <title>Caput 2</title>
+        <questionTitle>Expositio quorundam verborum capitis septimi spectantium ad descriptionem iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>51</folio>
+            <folio>52</folio>
+            <folio>53</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2fwj6" alias="advdiu-l5c3">
+        <fileName filestem="advdiu-a2fwj6"/>
+        <title>Caput 3</title>
+        <questionTitle>De significatione huius nominis iustificatio et triplici acceptione eius</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>53</folio>
+            <folio>54</folio>
+            <folio>55</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2g8x9" alias="advdiu-l5c4">
+        <fileName filestem="advdiu-a2g8x9"/>
+        <title>Caput 4</title>
+        <questionTitle>De multiplici iustitia a qua potest dici quis iustus, et quae sit proprie iustitia qua homo iustificatur et a qua simpliciter appellatur iustus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>55</folio>
+            <folio>56</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2hlqz" alias="advdiu-l5c5">
+        <fileName filestem="advdiu-a2hlqz"/>
+        <title>Caput 5</title>
+        <questionTitle>De illis quae in se complectitur iustificatio nostra</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>56</folio>
+            <folio>57</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2iwv0" alias="advdiu-l5c6">
+        <fileName filestem="advdiu-a2iwv0"/>
+        <title>Caput 6</title>
+        <questionTitle>De primo bono iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>57</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2ju0e" alias="advdiu-l5c7">
+        <fileName filestem="advdiu-a2ju0e"/>
+        <title>Caput 7</title>
+        <questionTitle>De secundo beneficio iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>57</folio>
+            <folio>58</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2l4hk" alias="advdiu-l5c8">
+        <fileName filestem="advdiu-a2l4hk"/>
+        <title>Caput 8</title>
+        <questionTitle>De tertio bono iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>58</folio>
+            <folio>59</folio>
+            <folio>60</folio>
+            <folio>61</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2n0j3" alias="advdiu-l5c9">
+        <fileName filestem="advdiu-a2n0j3"/>
+        <title>Caput 9</title>
+        <questionTitle>De quarto beneficio iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>61</folio>
+            <folio>62</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2nncj" alias="advdiu-l5c10">
+        <fileName filestem="advdiu-a2nncj"/>
+        <title>Caput 10</title>
+        <questionTitle>Peccati incommoda et bona iustificationis expressa in parabola filii prodigi</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>62</folio>
+            <folio>63</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2pgmw" alias="advdiu-l5c11">
+        <fileName filestem="advdiu-a2pgmw"/>
+        <title>Caput 11</title>
+        <questionTitle>Quid in re ipsa iustificatio</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>63</folio>
+            <folio>64</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2q4sv" alias="advdiu-l5c12">
+        <fileName filestem="advdiu-a2q4sv"/>
+        <title>Caput 12</title>
+        <questionTitle>Baptismus non solum necessarius, sed etiam praeceptus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>64</folio>
+            <folio>65</folio>
+            <folio>66</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2r2ry" alias="advdiu-l5c13">
+        <fileName filestem="advdiu-a2r2ry"/>
+        <title>Caput 13</title>
+        <questionTitle>De tempore quo baptismus coepit esse in praecepto</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>66</folio>
+            <folio>67</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2rdyt" alias="advdiu-l5c14">
+        <fileName filestem="advdiu-a2rdyt"/>
+        <title>Caput 14</title>
+        <questionTitle>Adultis nonnumquam sufficere ad salutem votum baptismi</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>67</folio>
+            <folio>68</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2t3t4" alias="advdiu-l5c15">
+        <fileName filestem="advdiu-a2t3t4"/>
+        <title>Caput 15</title>
+        <questionTitle>De argumentis pro necessitate baptismi</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>68</folio>
+            <folio>69</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2tvmt" alias="advdiu-l5c16">
+        <fileName filestem="advdiu-a2tvmt"/>
+        <title>Caput 16</title>
+        <questionTitle>Mortuos in aetate infantili salvari non posse sine baptismo aut martyrio</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>69</folio>
+            <folio>70</folio>
+            <folio>71</folio>
+            <folio>72</folio>
+            <folio>73</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+    </div>
+    <div id="advdiu-a2ug61" alias="advdiu-l6" type="liber6">
+      <head>Liber 6</head>
+      <questionTitle>De praeparatione adultorum ad iustificationem</questionTitle>
+      <item id="advdiu-a2v0pa" alias="advdiu-l6prae">
+        <fileName filestem="advdiu-a2v0pa"/>
+        <title>Praefatio</title>
+        <questionTitle/>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>73</folio>
+            <folio>74</folio>
+            <folio>75</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2w3c7" alias="advdiu-l6c1">
+        <fileName filestem="advdiu-a2w3c7"/>
+        <title>Caput 1</title>
+        <questionTitle>De erroribus damnatis in quinto et sexto capite et summa quadam eorum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>75</folio>
+            <folio>76</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2wpie" alias="advdiu-l6c2">
+        <fileName filestem="advdiu-a2wpie"/>
+        <title>Caput 2</title>
+        <questionTitle>Cooperationem nostrae libertatis necessariam esse ad nostram iustificationem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>76</folio>
+            <folio>77</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2y1gn" alias="advdiu-l6c3">
+        <fileName filestem="advdiu-a2y1gn"/>
+        <title>Caput 3</title>
+        <questionTitle>De necessitate divinae gratiae ut praeparemur ad iustificationem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>77</folio>
+            <folio>78</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2yjgb" alias="advdiu-l6c4">
+        <fileName filestem="advdiu-a2yjgb"/>
+        <title>Caput 4</title>
+        <questionTitle>Dispositiones ad iustificationem magis esse tribuendas gratiae divinae quam nobis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>78</folio>
+            <folio>79</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2yy3t" alias="advdiu-l6c5">
+        <fileName filestem="advdiu-a2yy3t"/>
+        <title>Caput 5</title>
+        <questionTitle>Respondetur haereticorum obiectionibus contra necessitatem cooperationis nostrae ad iustificationem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>79</folio>
+            <folio>80</folio>
+            <folio>81</folio>
+            <folio>82</folio>
+            <folio>83</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a2za3u" alias="advdiu-l6c6">
+        <fileName filestem="advdiu-a2za3u"/>
+        <title>Caput 6</title>
+        <questionTitle>Quid sit gratia praeveniens et quotuplex</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>83</folio>
+            <folio>84</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a30jio" alias="advdiu-l6c7">
+        <fileName filestem="advdiu-a30jio"/>
+        <title>Caput 7</title>
+        <questionTitle>Posse peccatores per solam gratiam adiuvantem resurgere, sed ut plurimum etiam excitantem requiri</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>84</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a32g4d" alias="advdiu-l6c8">
+        <fileName filestem="advdiu-a32g4d"/>
+        <title>Caput 8</title>
+        <questionTitle>Opera excitantis gratiae a Deo solo in nobis fieri, et certe libertati nostrae non subiacere, sicut opera gratiae adiuvantis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>84</folio>
+            <folio>85</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a32zr4" alias="advdiu-l6c9">
+        <fileName filestem="advdiu-a32zr4"/>
+        <title>Caput 9</title>
+        <questionTitle>De duabus aliis gratiae excitantis et adiuvantis differentiis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>85</folio>
+            <folio>86</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a33xaq" alias="advdiu-l6c10">
+        <fileName filestem="advdiu-a33xaq"/>
+        <title>Caput 10</title>
+        <questionTitle>Gratiam praevenientem iustificationem nullatenus mereri possumus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>86</folio>
+            <folio>87</folio>
+            <folio>88</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a34sxw" alias="advdiu-l6c11">
+        <fileName filestem="advdiu-a34sxw"/>
+        <title>Caput 11</title>
+        <questionTitle>Satisfit argumentis pro meritis gratiae praevenientis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>88</folio>
+            <folio>89</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a36mzy" alias="advdiu-l6c12">
+        <fileName filestem="advdiu-a36mzy"/>
+        <title>Caput 12</title>
+        <questionTitle>De quattuor diffinitis a sancta synodo de fide qua disponimur ad iustitiam</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>89</folio>
+            <folio>90</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a378pp" alias="advdiu-l6c13">
+        <fileName filestem="advdiu-a378pp"/>
+        <title>Caput 13</title>
+        <questionTitle>Ad fidem necessaria est doctrina hominum, non autem fides humana</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>90</folio>
+            <folio>91</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a37kus" alias="advdiu-l6c14">
+        <fileName filestem="advdiu-a37kus"/>
+        <title>Caput 14</title>
+        <questionTitle>Fidem liberam esse et omnium subesse potestati</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>91</folio>
+            <folio>92</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a39jar" alias="advdiu-l6c15">
+        <fileName filestem="advdiu-a39jar"/>
+        <title>Caput 15</title>
+        <questionTitle>Quae fides in iustificando necessaria</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>92</folio>
+            <folio>93</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3b1eu" alias="advdiu-l6c16">
+        <fileName filestem="advdiu-a3b1eu"/>
+        <title>Caput 16</title>
+        <questionTitle>De utilitate et necessitate fidei ut disponamur ad iustitiam</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>93</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3cipy" alias="advdiu-l6c17">
+        <fileName filestem="advdiu-a3cipy"/>
+        <title>Caput 17</title>
+        <questionTitle>De sex probabilibus circa fidem necessariam ad iustitiam</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>93</folio>
+            <folio>94</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3dn45" alias="advdiu-l6c18">
+        <fileName filestem="advdiu-a3dn45"/>
+        <title>Caput 18</title>
+        <questionTitle>Fidei Christi haberi posse ignorantiam invincibilem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>94</folio>
+            <folio>95</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3eny5" alias="advdiu-l6c19">
+        <fileName filestem="advdiu-a3eny5"/>
+        <title>Caput 19</title>
+        <questionTitle>Iustificari et salvari posse etiamnum homines absque fide Christi explicita</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>95</folio>
+            <folio>96</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3fv6a" alias="advdiu-l6c20">
+        <fileName filestem="advdiu-a3fv6a"/>
+        <title>Caput 20</title>
+        <questionTitle>Sine actu fidei iustificari possent qui eam invincibiliter ignorarent</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>96</folio>
+            <folio>97</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3golw" alias="advdiu-l6c21">
+        <fileName filestem="advdiu-a3golw"/>
+        <title>Caput 21</title>
+        <questionTitle>Fidem unius Dei communiter et esse et fuisse omnibus necessariam, et nullum absque illa iustificatum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>97</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3hiai" alias="advdiu-l6c22">
+        <fileName filestem="advdiu-a3hiai"/>
+        <title>Caput 22</title>
+        <questionTitle>Iustificari aliquos etiamnum absque fide explicita, sed neminem sine ipsa salvari</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>97</folio>
+            <folio>98</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3jebi" alias="advdiu-l6c23">
+        <fileName filestem="advdiu-a3jebi"/>
+        <title>Caput 23</title>
+        <questionTitle>Confirmantur duo diffinita a patribus de timore</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>98</folio>
+            <folio>99</folio>
+            <folio>100</folio>
+            <folio>101</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3ktvc" alias="advdiu-l6c24">
+        <fileName filestem="advdiu-a3ktvc"/>
+        <title>Caput 24</title>
+        <questionTitle>Ex consensu doctorum firmatur utilitas timoris divinae iustitiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>101</folio>
+            <folio>102</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3ljb6" alias="advdiu-l6c25">
+        <fileName filestem="advdiu-a3ljb6"/>
+        <title>Caput 25</title>
+        <questionTitle>Cur patres usi sunt hoc loquendi genere quo et Protestantes, asserentes divinae iustitiae timore peccatores utiliter concuti</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>102</folio>
+            <folio>103</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3mkgu" alias="advdiu-l6c26">
+        <fileName filestem="advdiu-a3mkgu"/>
+        <title>Caput 26</title>
+        <questionTitle>Dissolvuntur obiectiones haereticorum contra utilitatem et bonitatem timoris poenarum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>103</folio>
+            <folio>104</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3nwkw" alias="advdiu-l6c27">
+        <fileName filestem="advdiu-a3nwkw"/>
+        <title>Caput 27</title>
+        <questionTitle>De tribus insinuatis a patribus de spe</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>104</folio>
+            <folio>105</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3pbvc" alias="advdiu-l6c28">
+        <fileName filestem="advdiu-a3pbvc"/>
+        <title>Caput 28</title>
+        <questionTitle>De utilitate et necessitate spei ad obtinendam remissionem peccatorum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>105</folio>
+            <folio>106</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3q5u3" alias="advdiu-l6c29">
+        <fileName filestem="advdiu-a3q5u3"/>
+        <title>Caput 29</title>
+        <questionTitle>Dilectio Dei ad iustitiam disponit et illam antecedit</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>106</folio>
+            <folio>107</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3r0dg" alias="advdiu-l6c30">
+        <fileName filestem="advdiu-a3r0dg"/>
+        <title>Caput 30</title>
+        <questionTitle>Solvuntur argumenta contendentium dilectionem Dei super omnia non disponere ad iustitiam, sed eam consequi</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>108</folio>
+            <folio>109</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3sbxf" alias="advdiu-l6c31">
+        <fileName filestem="advdiu-a3sbxf"/>
+        <title>Caput 31</title>
+        <questionTitle>Iustificari possunt homines absque dilectione Dei super omnia, non tamen absque dilectione Dei</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>109</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3tpmc" alias="advdiu-l6c32">
+        <fileName filestem="advdiu-a3tpmc"/>
+        <title>Caput 32</title>
+        <questionTitle>De poenitentiae necessitate ad suscipiendum sacrum baptisma</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>109</folio>
+            <folio>110</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3vksa" alias="advdiu-l6c33">
+        <fileName filestem="advdiu-a3vksa"/>
+        <title>Caput 33</title>
+        <questionTitle>De sexta dispositione ad iustitiam per propositum servandi mandata</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>110</folio>
+            <folio>111</folio>
+            <folio>112</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3vxtk" alias="advdiu-l6c34">
+        <fileName filestem="advdiu-a3vxtk"/>
+        <title>Caput 34</title>
+        <questionTitle>Dilectio Dei super omnia a peccato originali mundat, et iustificare potest eum qui per ignorantiam obnoxius esset mortali</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>112</folio>
+            <folio>113</folio>
+            <folio>114</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3wbdr" alias="advdiu-l6c35">
+        <fileName filestem="advdiu-a3wbdr"/>
+        <title>Caput 35</title>
+        <questionTitle>Dilectio Dei super omnia sufficit ad remissionem peccati mortalis non ignorati, si eius sit tamen virtualis poenitentia, non alias</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>114</folio>
+            <folio>115</folio>
+            <folio>116</folio>
+            <folio>117</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3wi1g" alias="advdiu-l6c36">
+        <fileName filestem="advdiu-a3wi1g"/>
+        <title>Caput 36</title>
+        <questionTitle>Dissolvuntur argumenta contra efficaciam dilectionis Dei ad iustificationem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>117</folio>
+            <folio>118</folio>
+            <folio>119</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3x3oc" alias="advdiu-l6c37">
+        <fileName filestem="advdiu-a3x3oc"/>
+        <title>Caput 37</title>
+        <questionTitle>Martyrium sine poenitentia ad iustificationem sufficit</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>119</folio>
+            <folio>120</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a3ywm7" alias="advdiu-l6c38">
+        <fileName filestem="advdiu-a3ywm7"/>
+        <title>Caput 38</title>
+        <questionTitle>Respondetur argumentis contra praerogativam martyrii ad obtinendum iustitiam</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>120</folio>
+            <folio>121</folio>
+            <folio>122</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a403zs" alias="advdiu-l6c39">
+        <fileName filestem="advdiu-a403zs"/>
+        <title>Caput 39</title>
+        <questionTitle>Oratio commodissima est dispositio ad iustitiam, sed non necessaria, ut iustificationis gratiam posset nonnumquam impetrare</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>122</folio>
+            <folio>123</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a40a0z" alias="advdiu-l6c40">
+        <fileName filestem="advdiu-a40a0z"/>
+        <title>Caput 40</title>
+        <questionTitle>Non omnia opera facta extra gratiam Dei sunt peccata</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>124</folio>
+            <folio>125</folio>
+            <folio>126</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a40om0" alias="advdiu-l6c41">
+        <fileName filestem="advdiu-a40om0"/>
+        <title>Caput 41</title>
+        <questionTitle>Responsio ad argumenta damnantium omnia opera peccatorum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>126</folio>
+            <folio>127</folio>
+            <folio>128</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a41stz" alias="advdiu-l6c42">
+        <fileName filestem="advdiu-a41stz"/>
+        <title>Caput 42</title>
+        <questionTitle>Non eo peccant gravius peccatores quo se ferventius ad gratiam disponunt, sed eo potius maiorem gratiam assequuntur</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>128</folio>
+            <folio>129</folio>
+            <folio>130</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+    </div>
+    <div id="advdiu-a42kew" alias="advdiu-l7" type="liber7">
+      <head>Liber 7</head>
+      <questionTitle>De causis iustificationis</questionTitle>
+      <item id="advdiu-a43bzt" alias="advdiu-l7prae">
+        <fileName filestem="advdiu-a43bzt"/>
+        <title>Praefatio</title>
+        <questionTitle/>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>130</folio>
+            <folio>131</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4411u" alias="advdiu-l7c1">
+        <fileName filestem="advdiu-a4411u"/>
+        <title>Caput 1</title>
+        <questionTitle>De decem nostrae iustificationis causis reducibilibus ad quattuor</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>131</folio>
+            <folio>132</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a44njv" alias="advdiu-l7c2">
+        <fileName filestem="advdiu-a44njv"/>
+        <title>Caput 2</title>
+        <questionTitle>De quinque praecipue hic diffinitis a concilio</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>132</folio>
+            <folio>133</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a455nx" alias="advdiu-l7c3">
+        <fileName filestem="advdiu-a455nx"/>
+        <title>Caput 3</title>
+        <questionTitle>De duobus aliis quae probabiliter videri possunt diffinita in postremis huius capitis verbis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>133</folio>
+            <folio>134</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a45tax" alias="advdiu-l7c4">
+        <fileName filestem="advdiu-a45tax"/>
+        <title>Caput 4</title>
+        <questionTitle>Solum Deum esse causam efficientem principalem nostrae iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>135</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a47gal" alias="advdiu-l7c5">
+        <fileName filestem="advdiu-a47gal"/>
+        <title>Caput 5</title>
+        <questionTitle>Solum Deum causam esse finalem ultimatam nostrae iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>135</folio>
+            <folio>136</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4801l" alias="advdiu-l7c6">
+        <fileName filestem="advdiu-a4801l"/>
+        <title>Caput 6</title>
+        <questionTitle>Christum multipliciter esse praecipuam secundum Deum causam nostrae iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>136</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a49fpp" alias="advdiu-l7c7">
+        <fileName filestem="advdiu-a49fpp"/>
+        <title>Caput 7</title>
+        <questionTitle>Christum fuisse causam meritoriam nostrae iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>136</folio>
+            <folio>137</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4aah9" alias="advdiu-l7c8">
+        <fileName filestem="advdiu-a4aah9"/>
+        <title>Caput 8</title>
+        <questionTitle>Quod Christus ex condigno satisfecerit pro nobis et nostram iustificationem meruerit</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>137</folio>
+            <folio>138</folio>
+            <folio>139</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4agh9" alias="advdiu-l7c9">
+        <fileName filestem="advdiu-a4agh9"/>
+        <title>Caput 9</title>
+        <questionTitle>Satisfit argumentis contra satisfactionem et meritum Christi ex condigno</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>139</folio>
+            <folio>140</folio>
+            <folio>141</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4c97o" alias="advdiu-l7c10">
+        <fileName filestem="advdiu-a4c97o"/>
+        <title>Caput 10</title>
+        <questionTitle>De variis scholasticorum opinionibus circa iustificativam Christi virtutem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>141</folio>
+            <folio>142</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4d1h3" alias="advdiu-l7c11">
+        <fileName filestem="advdiu-a4d1h3"/>
+        <title>Caput 11</title>
+        <questionTitle>Christum secundum suam humanitatem esse et fuisse causam efficientem instrumentalem nostrae iustificationis, aut certe ministerialem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>142</folio>
+            <folio>143</folio>
+            <folio>144</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4eo3a" alias="advdiu-l7c12">
+        <fileName filestem="advdiu-a4eo3a"/>
+        <title>Caput 12</title>
+        <questionTitle>Respondetur argumentis duobus contra iustificativam Christi virtutem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>144</folio>
+            <folio>145</folio>
+            <folio>146</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4fldv" alias="advdiu-l7c13">
+        <fileName filestem="advdiu-a4fldv"/>
+        <title>Caput 13</title>
+        <questionTitle>De argumento alio difficili contra iustificandi virtutem in Christo assertam</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>146</folio>
+            <folio>147</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4gwnf" alias="advdiu-l7c14">
+        <fileName filestem="advdiu-a4gwnf"/>
+        <title>Caput 14</title>
+        <questionTitle>Explicantur quaedam dubia occurrentia circa virtutem iustificandi quam Christi humanitati tribuimus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>147</folio>
+            <folio>148</folio>
+            <folio>149</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4iw2d" alias="advdiu-l7c15">
+        <fileName filestem="advdiu-a4iw2d"/>
+        <title>Caput 15</title>
+        <questionTitle>De virtute quam habuerunt operationes et passiones Christi secundum opinionem sancti Thomae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>149</folio>
+            <folio>150</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4j3pb" alias="advdiu-l7c16">
+        <fileName filestem="advdiu-a4j3pb"/>
+        <title>Caput 16</title>
+        <questionTitle>Probatur opinio sancti Thomae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>150</folio>
+            <folio>151</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4jekk" alias="advdiu-l7c17">
+        <fileName filestem="advdiu-a4jekk"/>
+        <title>Caput 17</title>
+        <questionTitle>De variis modis defendendi sancti Thomae opinionem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>151</folio>
+            <folio>152</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4kpx0" alias="advdiu-l7c18">
+        <fileName filestem="advdiu-a4kpx0"/>
+        <title>Caput 18</title>
+        <questionTitle>De virtute humanarum Christi operationum ad iustificandum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>152</folio>
+            <folio>153</folio>
+            <folio>154</folio>
+            <folio>155</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4m27q" alias="advdiu-l7c19">
+        <fileName filestem="advdiu-a4m27q"/>
+        <title>Caput 19</title>
+        <questionTitle>Christus secundum humanitatem causa exemplaris iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>155</folio>
+            <folio>156</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4mx4d" alias="advdiu-l7c20">
+        <fileName filestem="advdiu-a4mx4d"/>
+        <title>Caput 20</title>
+        <questionTitle>Christi gloriam causam esse finalem, non ultimatam tamen, nostrae iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>157</folio>
+            <folio>158</folio>
+            <folio>159</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4o8sa" alias="advdiu-l7c21">
+        <fileName filestem="advdiu-a4o8sa"/>
+        <title>Caput 21</title>
+        <questionTitle>De novis quorundam opinionibus asserentium Christi iustitiam causam esse formalem nostrae iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>159</folio>
+            <folio>160</folio>
+            <folio>161</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4q55y" alias="advdiu-l7c22">
+        <fileName filestem="advdiu-a4q55y"/>
+        <title>Caput 22</title>
+        <questionTitle>Quod Christi iustitia neque sit neque possit esse causa formalis nostrae iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>161</folio>
+            <folio>162</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4rpki" alias="advdiu-l7c23">
+        <fileName filestem="advdiu-a4rpki"/>
+        <title>Caput 23</title>
+        <questionTitle>Respondetur argumentis probare nitentium Christi iustitiam esse causam formalem nostrae iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>162</folio>
+            <folio>163</folio>
+            <folio>164</folio>
+            <folio>165</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4scj3" alias="advdiu-l7c24">
+        <fileName filestem="advdiu-a4scj3"/>
+        <title>Caput 24</title>
+        <questionTitle>Causa formalis nostrae iustificationis qualitas est inhaerens iustis, sicut albedo albis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>165</folio>
+            <folio>166</folio>
+            <folio>167</folio>
+            <folio>168</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4t1fm" alias="advdiu-l7c25">
+        <fileName filestem="advdiu-a4t1fm"/>
+        <title>Caput 25</title>
+        <questionTitle>Gratiam et caritatem esse idem re et sola ratione distingui</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>168</folio>
+            <folio>169</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4tzg3" alias="advdiu-l7c26">
+        <fileName filestem="advdiu-a4tzg3"/>
+        <title>Caput 26</title>
+        <questionTitle>Solvuntur argumenta contra identitatem caritatis et gratiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>169</folio>
+            <folio>170</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4upi2" alias="advdiu-l7c27">
+        <fileName filestem="advdiu-a4upi2"/>
+        <title>Caput 27</title>
+        <questionTitle>Verba huius capitis et canonis 11 non adversantur, sed favent potius opinionibus Doctoris Subtilis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>170</folio>
+            <folio>171</folio>
+            <folio>172</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4wk3j" alias="advdiu-l7c28">
+        <fileName filestem="advdiu-a4wk3j"/>
+        <title>Caput 28</title>
+        <questionTitle>Virtutes infusas conexas esse quoad infusionem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>172</folio>
+            <folio>173</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a4xol5" alias="advdiu-l7c29">
+        <fileName filestem="advdiu-a4xol5"/>
+        <title>Caput 29</title>
+        <questionTitle>Sacramenta omnia novae legis causam esse instrumentalem nostrae iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>173</folio>
+            <folio>174</folio>
+            <folio>175</folio>
+            <folio>176</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+    </div>
+    <div id="advdiu-a4yc9a" alias="advdiu-l8" type="liber8">
+      <head>Liber 8</head>
+      <questionTitle>De gratuita per fidem iustificatione</questionTitle>
+      <item id="advdiu-a4yzxg" alias="advdiu-l8prae">
+        <fileName filestem="advdiu-a4yzxg"/>
+        <title>Praefatio</title>
+        <questionTitle/>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>177</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a50zf0" alias="advdiu-l8c1">
+        <fileName filestem="advdiu-a50zf0"/>
+        <title>Caput 1</title>
+        <questionTitle>De perversis interpretationibus quorundam Pauli verborum, et legitima eorum ex sententia patrum expositione</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>178</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a516ve" alias="advdiu-l8c2">
+        <fileName filestem="advdiu-a516ve"/>
+        <title>Caput 2</title>
+        <questionTitle>Intellexit semper Ecclesia verba illa, iustificari per fidem, sicut exposuere patres</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>178</folio>
+            <folio>179</folio>
+            <folio>180</folio>
+            <folio>181</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a51mp2" alias="advdiu-l8c3">
+        <fileName filestem="advdiu-a51mp2"/>
+        <title>Caput 3</title>
+        <questionTitle>Explicatur magis et corroboratur expositio a patribus data verbis his, iustificari per fidem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>181</folio>
+            <folio>182</folio>
+            <folio>183</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a52hd7" alias="advdiu-l8c4">
+        <fileName filestem="advdiu-a52hd7"/>
+        <title>Caput 4</title>
+        <questionTitle>Ex consensu doctorum confirmatur idem esse iustificari gratis vel absque operibus et iustificari sine meritis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>183</folio>
+            <folio>184</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a54e2b" alias="advdiu-l8c5">
+        <fileName filestem="advdiu-a54e2b"/>
+        <title>Caput 5</title>
+        <questionTitle>Confirmatur magis idem esse iustificari gratis et iustificari absque meritis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>184</folio>
+            <folio>185</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a553hv" alias="advdiu-l8c6">
+        <fileName filestem="advdiu-a553hv"/>
+        <title>Caput 6</title>
+        <questionTitle>Doctores antiqui agentes cum Catholicis persaepe asseruerunt peccatores mereri suam iustificationem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>185</folio>
+            <folio>186</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a559pz" alias="advdiu-l8c7">
+        <fileName filestem="advdiu-a559pz"/>
+        <title>Caput 7</title>
+        <questionTitle>Fidem secundum Augustinum mereri aliquo modo iustificationem, neque id umquam ab eo retractatum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>186</folio>
+            <folio>187</folio>
+            <folio>188</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a55pgl" alias="advdiu-l8c8">
+        <fileName filestem="advdiu-a55pgl"/>
+        <title>Caput 8</title>
+        <questionTitle>Peccatores mereri possunt ex congruo gratiam iustificantem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>188</folio>
+            <folio>189</folio>
+            <folio>190</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a570z5" alias="advdiu-l8c9">
+        <fileName filestem="advdiu-a570z5"/>
+        <title>Caput 9</title>
+        <questionTitle>Dispositiones ad iustificationem causae sunt ipsius aliquo modo</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>190</folio>
+            <folio>191</folio>
+            <folio>192</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5761l" alias="advdiu-l8c10">
+        <fileName filestem="advdiu-a5761l"/>
+        <title>Caput 10</title>
+        <questionTitle>Conciliantur sancti doctores secum et verba decreti cum ipsis et cum meritis ex congruo</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>192</folio>
+            <folio>193</folio>
+            <folio>194</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a58no8" alias="advdiu-l8c11">
+        <fileName filestem="advdiu-a58no8"/>
+        <title>Caput 11</title>
+        <questionTitle>De argumentis contra iustificationis merita ex congruo</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>194</folio>
+            <folio>195</folio>
+            <folio>196</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a59k0f" alias="advdiu-l8c12">
+        <fileName filestem="advdiu-a59k0f"/>
+        <title>Caput 12</title>
+        <questionTitle>Explicantur testimonia quaedam quae pugnare in speciem videntur contra merita ex congruo</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>196</folio>
+            <folio>197</folio>
+            <folio>198</folio>
+            <folio>199</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a59pxm" alias="advdiu-l8c13">
+        <fileName filestem="advdiu-a59pxm"/>
+        <title>Caput 13</title>
+        <questionTitle>Non idem est moveri hominem ad gratiam et iustificari, neque eadem est gratia praeveniens et iustificans</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>199</folio>
+            <folio>200</folio>
+            <folio>201</folio>
+            <folio>202</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5blvj" alias="advdiu-l8c14">
+        <fileName filestem="advdiu-a5blvj"/>
+        <title>Caput 14</title>
+        <questionTitle>Magister Sententiarum non negavit, sed insinuavit potius iustificationis merita ex congruo</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>202</folio>
+            <folio>203</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5c98l" alias="advdiu-l8c15">
+        <fileName filestem="advdiu-a5c98l"/>
+        <title>Caput 15</title>
+        <questionTitle>Merita ex congruo non sunt dicenda merita simpliciter</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>203</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+    </div>
+    <div id="advdiu-a5d4te" alias="advdiu-l9" type="liber9">
+      <head>Liber 9</head>
+      <questionTitle>De incertitudine gratiae</questionTitle>
+      <item id="advdiu-a5e0e7" alias="advdiu-l9prae">
+        <fileName filestem="advdiu-a5e0e7"/>
+        <title>Praefatio</title>
+        <questionTitle/>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>204</folio>
+            <folio>205</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5f0af" alias="advdiu-l9c1">
+        <fileName filestem="advdiu-a5f0af"/>
+        <title>Caput 1</title>
+        <questionTitle>Expositio capitis 9 et errorum qui in eo damnantur</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>205</folio>
+            <folio>206</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5gnbr" alias="advdiu-l9c2">
+        <fileName filestem="advdiu-a5gnbr"/>
+        <title>Caput 2</title>
+        <questionTitle>De multiplici certitudine</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>206</folio>
+            <folio>207</folio>
+            <folio>208</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5i59k" alias="advdiu-l9c3">
+        <fileName filestem="advdiu-a5i59k"/>
+        <title>Caput 3</title>
+        <questionTitle>De certitudine fidei divinae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>208</folio>
+            <folio>209</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5ipc1" alias="advdiu-l9c4">
+        <fileName filestem="advdiu-a5ipc1"/>
+        <title>Caput 4</title>
+        <questionTitle>De distinctione fidei humanae a dubio et opinione, et de variis gradibus ipsius</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>209</folio>
+            <folio>210</folio>
+            <folio>211</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5jy79" alias="advdiu-l9c5">
+        <fileName filestem="advdiu-a5jy79"/>
+        <title>Caput 5</title>
+        <questionTitle>De quattuor omnibus circa hunc articulum certis et duobus controversis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>211</folio>
+            <folio>212</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5kdsx" alias="advdiu-l9c6">
+        <fileName filestem="advdiu-a5kdsx"/>
+        <title>Caput 6</title>
+        <questionTitle>Soli illi quibus revelata est sua iustificatio obligati fuerunt eam certo credere</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>212</folio>
+            <folio>213</folio>
+            <folio>214</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5lzm5" alias="advdiu-l9c7">
+        <fileName filestem="advdiu-a5lzm5"/>
+        <title>Caput 7</title>
+        <questionTitle>De varietate opinionum circa possibilitatem certitudinis gratiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>214</folio>
+            <folio>215</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5ndzv" alias="advdiu-l9c8">
+        <fileName filestem="advdiu-a5ndzv"/>
+        <title>Caput 8</title>
+        <questionTitle>De sententia synodi pro incertitudine gratiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>215</folio>
+            <folio>216</folio>
+            <folio>217</folio>
+            <folio>218</folio>
+            <folio>219</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5nm74" alias="advdiu-l9c9">
+        <fileName filestem="advdiu-a5nm74"/>
+        <title>Caput 9</title>
+        <questionTitle>De testimonio Iob pro incertitudine gratiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>219</folio>
+            <folio>220</folio>
+            <folio>221</folio>
+            <folio>222</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5pljj" alias="advdiu-l9c10">
+        <fileName filestem="advdiu-a5pljj"/>
+        <title>Caput 10</title>
+        <questionTitle>De testimoniis Davidis et Salomonis pro incertitudine gratiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>222</folio>
+            <folio>223</folio>
+            <folio>224</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5pssx" alias="advdiu-l9c11">
+        <fileName filestem="advdiu-a5pssx"/>
+        <title>Caput 11</title>
+        <questionTitle>De testimoniis Danielis, Ioelis, Ionae et Petri atque Ecclesiastici pro incertitudine gratiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>224</folio>
+            <folio>225</folio>
+            <folio>226</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5rlln" alias="advdiu-l9c12">
+        <fileName filestem="advdiu-a5rlln"/>
+        <title>Caput 12</title>
+        <questionTitle>De testimoniis Pauli pro incertitudine iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>226</folio>
+            <folio>227</folio>
+            <folio>228</folio>
+            <folio>229</folio>
+            <folio>230</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5rxrh" alias="advdiu-l9c13">
+        <fileName filestem="advdiu-a5rxrh"/>
+        <title>Caput 13</title>
+        <questionTitle>De testimoniis antiquorum doctorum pro incertitudine iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>230</folio>
+            <folio>231</folio>
+            <folio>232</folio>
+            <folio>233</folio>
+            <folio>234</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5svd5" alias="advdiu-l9c14">
+        <fileName filestem="advdiu-a5svd5"/>
+        <title>Caput 14</title>
+        <questionTitle>De consensu scholasticorum doctorum pro incertitudine gratiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>234</folio>
+            <folio>235</folio>
+            <folio>236</folio>
+            <folio>237</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5t5mv" alias="advdiu-l9c15">
+        <fileName filestem="advdiu-a5t5mv"/>
+        <title>Caput 15</title>
+        <questionTitle>De testimoniis Scoti pro incertitudine iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>237</folio>
+            <folio>238</folio>
+            <folio>239</folio>
+            <folio>240</folio>
+            <folio>241</folio>
+            <folio>242</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5uhi1" alias="advdiu-l9c16">
+        <fileName filestem="advdiu-a5uhi1"/>
+        <title>Caput 16</title>
+        <questionTitle>De testimonio scholarum insignium pro incertitudine iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>242</folio>
+            <folio>243</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5wb59" alias="advdiu-l9c17">
+        <fileName filestem="advdiu-a5wb59"/>
+        <title>Caput 17</title>
+        <questionTitle>De argumentis theologicis pro incertitudine iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>243</folio>
+            <folio>244</folio>
+            <folio>245</folio>
+            <folio>246</folio>
+            <folio>247</folio>
+            <folio>248</folio>
+            <folio>249</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5x4r1" alias="advdiu-l9c18">
+        <fileName filestem="advdiu-a5x4r1"/>
+        <title>Caput 18</title>
+        <questionTitle>De Apostolicae Sedis definitione pro incertitudine gratiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>249</folio>
+            <folio>250</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5ypwe" alias="advdiu-l9c19">
+        <fileName filestem="advdiu-a5ypwe"/>
+        <title>Caput 19</title>
+        <questionTitle>De testimonio quod Spiritus Sanctus exhibet nostrae iustificationi</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>250</folio>
+            <folio>251</folio>
+            <folio>252</folio>
+            <folio>253</folio>
+            <folio>254</folio>
+            <folio>255</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a5zbli" alias="advdiu-l9c20">
+        <fileName filestem="advdiu-a5zbli"/>
+        <title>Caput 20</title>
+        <questionTitle>De testimonio quod conscientia praestat nostrae iustificationi</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>255</folio>
+            <folio>256</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a600tv" alias="advdiu-l9c21">
+        <fileName filestem="advdiu-a600tv"/>
+        <title>Caput 21</title>
+        <questionTitle>De scientia donorum Dei</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>256</folio>
+            <folio>257</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a619l5" alias="advdiu-l9c22">
+        <fileName filestem="advdiu-a619l5"/>
+        <title>Caput 22</title>
+        <questionTitle>De probatione verae fidei</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>257</folio>
+            <folio>258</folio>
+            <folio>259</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a636mf" alias="advdiu-l9c23">
+        <fileName filestem="advdiu-a636mf"/>
+        <title>Caput 23</title>
+        <questionTitle>De certitudine Pauli de sua gratia</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>259</folio>
+            <folio>260</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a63x28" alias="advdiu-l9c24">
+        <fileName filestem="advdiu-a63x28"/>
+        <title>Caput 24</title>
+        <questionTitle>De certitudine gratiae ex proximorum dilectione</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>260</folio>
+            <folio>261</folio>
+            <folio>262</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a655wr" alias="advdiu-l9c25">
+        <fileName filestem="advdiu-a655wr"/>
+        <title>Caput 25</title>
+        <questionTitle>De certitudine gratiae ex eo quod cor nostrum non reprehendit nos</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>263</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a66u3q" alias="advdiu-l9c26">
+        <fileName filestem="advdiu-a66u3q"/>
+        <title>Caput 26</title>
+        <questionTitle>Quae doceat Spiritus Sanctus iustos omnes et quatenus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>263</folio>
+            <folio>264</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a676gl" alias="advdiu-l9c27">
+        <fileName filestem="advdiu-a676gl"/>
+        <title>Caput 27</title>
+        <questionTitle>De nomine novo promisso vincentibus, quod nemo scit nisi qui accipit</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>264</folio>
+            <folio>265</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a691os" alias="advdiu-l9c28">
+        <fileName filestem="advdiu-a691os"/>
+        <title>Caput 28</title>
+        <questionTitle>De haesitatione impediente effectum orationum nostrarum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>265</folio>
+            <folio>266</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a696zv" alias="advdiu-l9c29">
+        <fileName filestem="advdiu-a696zv"/>
+        <title>Caput 29</title>
+        <questionTitle>Aliud est certam facere vocationem et electionem nostram, aliud certas eas nobis esse</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>266</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6aa30" alias="advdiu-l9c30">
+        <fileName filestem="advdiu-a6aa30"/>
+        <title>Caput 30</title>
+        <questionTitle>De certitudine Iob et Davidis de sua iustificatione</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>266</folio>
+            <folio>267</folio>
+            <folio>268</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6aj2j" alias="advdiu-l9c31">
+        <fileName filestem="advdiu-a6aj2j"/>
+        <title>Caput 31</title>
+        <questionTitle>De certitudine gratiae ex probatione in tentationibus et familiaritate divina</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>268</folio>
+            <folio>269</folio>
+            <folio>270</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6ar8a" alias="advdiu-l9c32">
+        <fileName filestem="advdiu-a6ar8a"/>
+        <title>Caput 32</title>
+        <questionTitle>Responsio ad testimonia Dionysii, Antonii, Leonis et Cyrilli pro certitudine gratiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>270</folio>
+            <folio>271</folio>
+            <folio>272</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6bkgy" alias="advdiu-l9c33">
+        <fileName filestem="advdiu-a6bkgy"/>
+        <title>Caput 33</title>
+        <questionTitle>Explicantur testimonia Ambrosii et Hieronymi quae afferuntur contra incertitudinem gratiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>272</folio>
+            <folio>273</folio>
+            <folio>274</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6bqaz" alias="advdiu-l9c34">
+        <fileName filestem="advdiu-a6bqaz"/>
+        <title>Caput 34</title>
+        <questionTitle>De expositione testimoniorum Augustini, Chrysostomi, Theophylacti et Gregorii contra incertitudinem gratiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>274</folio>
+            <folio>275</folio>
+            <folio>276</folio>
+            <folio>277</folio>
+            <folio>278</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6ddad" alias="advdiu-l9c35">
+        <fileName filestem="advdiu-a6ddad"/>
+        <title>Caput 35</title>
+        <questionTitle>Expositio testimoniorum Bernardi contra incertitudinem gratiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>278</folio>
+            <folio>279</folio>
+            <folio>280</folio>
+            <folio>281</folio>
+            <folio>282</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6eny1" alias="advdiu-l9c36">
+        <fileName filestem="advdiu-a6eny1"/>
+        <title>Caput 36</title>
+        <questionTitle>Respondetur obiectis ex theologis scholasticis pro certitudine gratiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>282</folio>
+            <folio>283</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6ghv2" alias="advdiu-l9c37">
+        <fileName filestem="advdiu-a6ghv2"/>
+        <title>Caput 37</title>
+        <questionTitle>Ex certitudine fidei male colligitur certitudo gratiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>283</folio>
+            <folio>284</folio>
+            <folio>285</folio>
+            <folio>286</folio>
+            <folio>287</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6gph2" alias="advdiu-l9c38">
+        <fileName filestem="advdiu-a6gph2"/>
+        <title>Caput 38</title>
+        <questionTitle>Ex certitudine spei non recte colligitur certitudo gratiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>287</folio>
+            <folio>288</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6iejt" alias="advdiu-l9c39">
+        <fileName filestem="advdiu-a6iejt"/>
+        <title>Caput 39</title>
+        <questionTitle>Ex certitudine caritatis nostrae in Deum aut poenitentiae non potest colligi certitudo fidei de gratia</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>289</folio>
+            <folio>290</folio>
+            <folio>291</folio>
+            <folio>292</folio>
+            <folio>293</folio>
+            <folio>294</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6jk5x" alias="advdiu-l9c40">
+        <fileName filestem="advdiu-a6jk5x"/>
+        <title>Caput 40</title>
+        <questionTitle>Neque ex vitae mutatae experientia, neque ex pace et laetitia iustorum satis idonee colligitur certitudo fidei de gratia</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>294</folio>
+            <folio>295</folio>
+            <folio>296</folio>
+            <folio>297</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6ky13" alias="advdiu-l9c41">
+        <fileName filestem="advdiu-a6ky13"/>
+        <title>Caput 41</title>
+        <questionTitle>Ex susceptis sacramentis non habetur certitudo fidei de gratia</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>297</folio>
+            <folio>298</folio>
+            <folio>299</folio>
+            <folio>300</folio>
+            <folio>301</folio>
+            <folio>302</folio>
+            <folio>303</folio>
+            <folio>304</folio>
+            <folio>305</folio>
+            <folio>306</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6l6fu" alias="advdiu-l9c42">
+        <fileName filestem="advdiu-a6l6fu"/>
+        <title>Caput 42</title>
+        <questionTitle>De incertitudine innocentiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>306</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6n5f6" alias="advdiu-l9c43">
+        <fileName filestem="advdiu-a6n5f6"/>
+        <title>Caput 43</title>
+        <questionTitle>De certitudine martyrum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>306</folio>
+            <folio>307</folio>
+            <folio>308</folio>
+            <folio>309</folio>
+            <folio>310</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6ohax" alias="advdiu-l9c44">
+        <fileName filestem="advdiu-a6ohax"/>
+        <title>Caput 44</title>
+        <questionTitle>Neque ex Philosopho, neque ex rebus quibus comparatur caritas, idonee probatur certitudo gratiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>310</folio>
+            <folio>311</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6pisj" alias="advdiu-l9c45">
+        <fileName filestem="advdiu-a6pisj"/>
+        <title>Caput 45</title>
+        <questionTitle>De signis et indiciis seu coniecturis gratiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>311</folio>
+            <folio>312</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6pv4r" alias="advdiu-l9c46">
+        <fileName filestem="advdiu-a6pv4r"/>
+        <title>Caput 46</title>
+        <questionTitle>Possunt viri spiritales certitudinem assequi de sua gratia</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>312</folio>
+            <folio>313</folio>
+            <folio>314</folio>
+            <folio>315</folio>
+            <folio>316</folio>
+            <folio>317</folio>
+            <folio>318</folio>
+            <folio>319</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6rtqx" alias="advdiu-l9c47">
+        <fileName filestem="advdiu-a6rtqx"/>
+        <title>Caput 47</title>
+        <questionTitle>De tribus differentiis certitudinis moralis et fidei</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>319</folio>
+            <folio>320</folio>
+            <folio>321</folio>
+            <folio>322</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+    </div>
+    <div id="advdiu-a6s881" alias="advdiu-l10" type="liber10">
+      <head>Liber 10</head>
+      <questionTitle>De gratiae et gloriae inaequalitate</questionTitle>
+      <item id="advdiu-a6smp5" alias="advdiu-l10prae">
+        <fileName filestem="advdiu-a6smp5"/>
+        <title>Praefatio</title>
+        <questionTitle/>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>322</folio>
+            <folio>323</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6ump0" alias="advdiu-l10c1">
+        <fileName filestem="advdiu-a6ump0"/>
+        <title>Caput 1</title>
+        <questionTitle>De expositione sententiae patrum et erroribus ab eis damnatis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>323</folio>
+            <folio>324</folio>
+            <folio>325</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6usgm" alias="advdiu-l10c2">
+        <fileName filestem="advdiu-a6usgm"/>
+        <title>Caput 2</title>
+        <questionTitle>Quod iusti queant, dum hic vivunt, in iustitia crescere et proficere</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>325</folio>
+            <folio>326</folio>
+            <folio>327</folio>
+            <folio>328</folio>
+            <folio>329</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6way5" alias="advdiu-l10c3">
+        <fileName filestem="advdiu-a6way5"/>
+        <title>Caput 3</title>
+        <questionTitle>De inaequalitate gratiae iustorum in hac vita</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>329</folio>
+            <folio>330</folio>
+            <folio>331</folio>
+            <folio>332</folio>
+            <folio>333</folio>
+            <folio>334</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6xnji" alias="advdiu-l10c4">
+        <fileName filestem="advdiu-a6xnji"/>
+        <title>Caput 4</title>
+        <questionTitle>Non omnes iusti erunt aequales in gloria</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>334</folio>
+            <folio>335</folio>
+            <folio>336</folio>
+            <folio>337</folio>
+            <folio>338</folio>
+            <folio>339</folio>
+            <folio>340</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6ygxm" alias="advdiu-l10c5">
+        <fileName filestem="advdiu-a6ygxm"/>
+        <title>Caput 5</title>
+        <questionTitle>De profectu iusti et inaequalitate gratiae et gloriae sanctorum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>340</folio>
+            <folio>341</folio>
+            <folio>342</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a6zucw" alias="advdiu-l10c6">
+        <fileName filestem="advdiu-a6zucw"/>
+        <title>Caput 6</title>
+        <questionTitle>Confirmatur profectus iustorum et inaequalitas ipsorum in gratia et gloria</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>342</folio>
+            <folio>343</folio>
+            <folio>344</folio>
+            <folio>345</folio>
+            <folio>346</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a70k0p" alias="advdiu-l10c7">
+        <fileName filestem="advdiu-a70k0p"/>
+        <title>Caput 7</title>
+        <questionTitle>Respondetur argumentis Ioviniani</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>346</folio>
+            <folio>347</folio>
+            <folio>348</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a724dp" alias="advdiu-l10c8">
+        <fileName filestem="advdiu-a724dp"/>
+        <title>Caput 8</title>
+        <questionTitle>De pulcherrima via conciliandi Paulum cum Iacobo, quae nobis ex doctrina sanctae synodi illuxit</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>348</folio>
+            <folio>349</folio>
+            <folio>350</folio>
+            <folio>351</folio>
+            <folio>352</folio>
+            <folio>353</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+    </div>
+    <div id="advdiu-a72zqz" alias="advdiu-l11" type="liber11">
+      <head>Liber 11</head>
+      <questionTitle>De observatione mandatorum</questionTitle>
+      <item id="advdiu-a73v49" alias="advdiu-l11prae">
+        <fileName filestem="advdiu-a73v49"/>
+        <title>Praefatio</title>
+        <questionTitle/>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>353</folio>
+            <folio>354</folio>
+            <folio>355</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7471i" alias="advdiu-l11c1">
+        <fileName filestem="advdiu-a7471i"/>
+        <title>Caput 1</title>
+        <questionTitle>Brevis summa capituli et de quattuor erroribus damnatis in primis illius verbis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>355</folio>
+            <folio>356</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a75fbq" alias="advdiu-l11c2">
+        <fileName filestem="advdiu-a75fbq"/>
+        <title>Caput 2</title>
+        <questionTitle>De certa distinctione mandatorum a consiliis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>356</folio>
+            <folio>357</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a75p1l" alias="advdiu-l11c3">
+        <fileName filestem="advdiu-a75p1l"/>
+        <title>Caput 3</title>
+        <questionTitle>Distinctio mandatorum a consiliis probatur ex Scripturis et sacris doctoribus ac consensu totius Ecclesiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>357</folio>
+            <folio>358</folio>
+            <folio>359</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a768c2" alias="advdiu-l11c4">
+        <fileName filestem="advdiu-a768c2"/>
+        <title>Caput 4</title>
+        <questionTitle>De triplici via dignoscendi mandata a consiliis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>359</folio>
+            <folio>360</folio>
+            <folio>361</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7745h" alias="advdiu-l11c5">
+        <fileName filestem="advdiu-a7745h"/>
+        <title>Caput 5</title>
+        <questionTitle>De tribus quae in genere ostendunt et perfectos et iustificatos omnes subditos esse mandatis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>361</folio>
+            <folio>362</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a78aj0" alias="advdiu-l11c6">
+        <fileName filestem="advdiu-a78aj0"/>
+        <title>Caput 6</title>
+        <questionTitle>Iustificatos non esse liberos a mandatis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>362</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a78yjz" alias="advdiu-l11c7">
+        <fileName filestem="advdiu-a78yjz"/>
+        <title>Caput 7</title>
+        <questionTitle>Perfectos subditos esse mandatis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>362</folio>
+            <folio>363</folio>
+            <folio>364</folio>
+            <folio>365</folio>
+            <folio>366</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7agev" alias="advdiu-l11c8">
+        <fileName filestem="advdiu-a7agev"/>
+        <title>Caput 8</title>
+        <questionTitle>Diluuntur obiectiones haereticorum contra obligationem mandatorum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>366</folio>
+            <folio>367</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7b8is" alias="advdiu-l11c9">
+        <fileName filestem="advdiu-a7b8is"/>
+        <title>Caput 9</title>
+        <questionTitle>De possibilitate mandatorum ex doctorum Ecclesiae concordi testimonio</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>367</folio>
+            <folio>368</folio>
+            <folio>369</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7cai1" alias="advdiu-l11c10">
+        <fileName filestem="advdiu-a7cai1"/>
+        <title>Caput 10</title>
+        <questionTitle>De testimoniis Scripturae pro mandatorum possibilitate</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>369</folio>
+            <folio>370</folio>
+            <folio>371</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7cuuj" alias="advdiu-l11c11">
+        <fileName filestem="advdiu-a7cuuj"/>
+        <title>Caput 11</title>
+        <questionTitle>De difficultate mandatorum et necessitate gratiae ad ea servanda</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>371</folio>
+            <folio>372</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7d2qq" alias="advdiu-l11c12">
+        <fileName filestem="advdiu-a7d2qq"/>
+        <title>Caput 12</title>
+        <questionTitle>Iustis facilia esse et suavia Dei mandata</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>372</folio>
+            <folio>373</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7dr8s" alias="advdiu-l11c13">
+        <fileName filestem="advdiu-a7dr8s"/>
+        <title>Caput 13</title>
+        <questionTitle>Possibilia esse Dei mandata ex lumine naturali</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>373</folio>
+            <folio>374</folio>
+            <folio>375</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7f6ev" alias="advdiu-l11c14">
+        <fileName filestem="advdiu-a7f6ev"/>
+        <title>Caput 14</title>
+        <questionTitle>De argumentis Lutheri contra possibilitatem mandatorum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>375</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7gym8" alias="advdiu-l11c15">
+        <fileName filestem="advdiu-a7gym8"/>
+        <title>Caput 15</title>
+        <questionTitle>De expositione illius praecepti: Non concupisces</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>375</folio>
+            <folio>376</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7h65p" alias="advdiu-l11c16">
+        <fileName filestem="advdiu-a7h65p"/>
+        <title>Caput 16</title>
+        <questionTitle>Expugnantur alienae quaedam intelligentiae praecepti diligendi Deum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>376</folio>
+            <folio>377</folio>
+            <folio>378</folio>
+            <folio>379</folio>
+            <folio>380</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7iw49" alias="advdiu-l11c17">
+        <fileName filestem="advdiu-a7iw49"/>
+        <title>Caput 17</title>
+        <questionTitle>De legitima intelligentia praecepti diligendi Deum ex toto corde</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>380</folio>
+            <folio>381</folio>
+            <folio>382</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7kdgc" alias="advdiu-l11c18">
+        <fileName filestem="advdiu-a7kdgc"/>
+        <title>Caput 18</title>
+        <questionTitle>De quadam expositione praecepti diligendi Deum, neque omnino eadem neque in totum ab statim tradita diversa</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>382</folio>
+            <folio>383</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7kw51" alias="advdiu-l11c19">
+        <fileName filestem="advdiu-a7kw51"/>
+        <title>Caput 19</title>
+        <questionTitle>De manifesta quadam Lutheri circa haec contradictione</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>383</folio>
+            <folio>384</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7lx21" alias="advdiu-l11c20">
+        <fileName filestem="advdiu-a7lx21"/>
+        <title>Caput 20</title>
+        <questionTitle>Quod nos impleamus legem Dei, et non ipse solus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>384</folio>
+            <folio>385</folio>
+            <folio>386</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7mym1" alias="advdiu-l11c21">
+        <fileName filestem="advdiu-a7mym1"/>
+        <title>Caput 21</title>
+        <questionTitle>Peccatoribus etiam possibilia esse mandata</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>386</folio>
+            <folio>387</folio>
+            <folio>388</folio>
+            <folio>389</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7nz7q" alias="advdiu-l11c22">
+        <fileName filestem="advdiu-a7nz7q"/>
+        <title>Caput 22</title>
+        <questionTitle>Explicatur patrum responsio ad argumentum ex frequentia venialium</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>389</folio>
+            <folio>390</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7p1s2" alias="advdiu-l11c23">
+        <fileName filestem="advdiu-a7p1s2"/>
+        <title>Caput 23</title>
+        <questionTitle>Quod artius teneantur iusti servare mandata</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>390</folio>
+            <folio>391</folio>
+            <folio>392</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7pfl6" alias="advdiu-l11c24">
+        <fileName filestem="advdiu-a7pfl6"/>
+        <title>Caput 24</title>
+        <questionTitle>Nemini satis est fides sola ad consequendum regnum caelorum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>392</folio>
+            <folio>393</folio>
+            <folio>394</folio>
+            <folio>395</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7qxvl" alias="advdiu-l11c25">
+        <fileName filestem="advdiu-a7qxvl"/>
+        <title>Caput 25</title>
+        <questionTitle>Quo sensu doctores ecclesiastici aliquando dixerint fide nos sola iustificari et salvari</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>395</folio>
+            <folio>396</folio>
+            <folio>397</folio>
+            <folio>398</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7ssn1" alias="advdiu-l11c26">
+        <fileName filestem="advdiu-a7ssn1"/>
+        <title>Caput 26</title>
+        <questionTitle>Expressis Scripturae testimoniis ostenditur aliqua fuisse opera iustorum aliena ab omni sorde peccati</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>398</folio>
+            <folio>399</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7u7go" alias="advdiu-l11c27">
+        <fileName filestem="advdiu-a7u7go"/>
+        <title>Caput 27</title>
+        <questionTitle>De repugnantia bonitatis et malitiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>400</folio>
+            <folio>401</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7vtwj" alias="advdiu-l11c28">
+        <fileName filestem="advdiu-a7vtwj"/>
+        <title>Caput 28</title>
+        <questionTitle>De praemiis operibus iustorum repositis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>401</folio>
+            <folio>402</folio>
+            <folio>403</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7x2e0" alias="advdiu-l11c29">
+        <fileName filestem="advdiu-a7x2e0"/>
+        <title>Caput 29</title>
+        <questionTitle>De fructibus bonorum operum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>403</folio>
+            <folio>404</folio>
+            <folio>405</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7y4nr" alias="advdiu-l11c30">
+        <fileName filestem="advdiu-a7y4nr"/>
+        <title>Caput 30</title>
+        <questionTitle>De laudibus bonorum operum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>405</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7yytl" alias="advdiu-l11c31">
+        <fileName filestem="advdiu-a7yytl"/>
+        <title>Caput 31</title>
+        <questionTitle>De quibusdam aliis quae ostendunt aliqua opera iustorum omni culpa vacasse</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>405</folio>
+            <folio>406</folio>
+            <folio>407</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a7zwk4" alias="advdiu-l11c32">
+        <fileName filestem="advdiu-a7zwk4"/>
+        <title>Caput 32</title>
+        <questionTitle>Ex consensu doctorum aliqua iustorum opera non esse peccata</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>407</folio>
+            <folio>408</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a81ma7" alias="advdiu-l11c33">
+        <fileName filestem="advdiu-a81ma7"/>
+        <title>Caput 33</title>
+        <questionTitle>De legitimo sensu testimoniorum quae Lutherus pro se adfert ex Genesi</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>408</folio>
+            <folio>409</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a82qnv" alias="advdiu-l11c34">
+        <fileName filestem="advdiu-a82qnv"/>
+        <title>Caput 34</title>
+        <questionTitle>De vera intelligentia testimonii Davidis citati a Luthero</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>409</folio>
+            <folio>410</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a82zvf" alias="advdiu-l11c35">
+        <fileName filestem="advdiu-a82zvf"/>
+        <title>Caput 35</title>
+        <questionTitle>Quis sit genuinus sensus verborum Salomonis quae pro se inducit Lutherus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>410</folio>
+            <folio>411</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a848xa" alias="advdiu-l11c36">
+        <fileName filestem="advdiu-a848xa"/>
+        <title>Caput 36</title>
+        <questionTitle>Enervatur argumentum Lutheri ex pravitate fomitis et verbis Christi de arbore mala</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>411</folio>
+            <folio>412</folio>
+            <folio>413</folio>
+            <folio>414</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a85lkg" alias="advdiu-l11c37">
+        <fileName filestem="advdiu-a85lkg"/>
+        <title>Caput 37</title>
+        <questionTitle>Ex praecepto diligendi Deum non colligi omnia opera nostra esse peccata</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>414</folio>
+            <folio>415</folio>
+            <folio>416</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a87kfl" alias="advdiu-l11c38">
+        <fileName filestem="advdiu-a87kfl"/>
+        <title>Caput 38</title>
+        <questionTitle>De verbis Esaiae: Quasi pannus menstruatae omnes iustitiae nostrae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>416</folio>
+            <folio>417</folio>
+            <folio>418</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a87qoo" alias="advdiu-l11c39">
+        <fileName filestem="advdiu-a87qoo"/>
+        <title>Caput 39</title>
+        <questionTitle>Ex Cypriano et Augustino nihil habet contra veritatem fidei Lutherus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>418</folio>
+            <folio>419</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a89n5y" alias="advdiu-l11c40">
+        <fileName filestem="advdiu-a89n5y"/>
+        <title>Caput 40</title>
+        <questionTitle>De verbis Iob et Gregorii quae in specie videntur favere Luthero</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>419</folio>
+            <folio>420</folio>
+            <folio>421</folio>
+            <folio>422</folio>
+            <folio>423</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a89s74" alias="advdiu-l11c41">
+        <fileName filestem="advdiu-a89s74"/>
+        <title>Caput 41</title>
+        <questionTitle>Expositio corollarii quarti de intuitu mercedis aeternae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>423</folio>
+            <folio>424</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8aouq" alias="advdiu-l11c42">
+        <fileName filestem="advdiu-a8aouq"/>
+        <title>Caput 42</title>
+        <questionTitle>Confirmatio doctrinae patrum de intuitu mercedis aeternae ex Scripturis, usu Ecclesiae et consensu doctorum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>424</folio>
+            <folio>425</folio>
+            <folio>426</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8c7ix" alias="advdiu-l11c43">
+        <fileName filestem="advdiu-a8c7ix"/>
+        <title>Caput 43</title>
+        <questionTitle>Bona opera non vitiari ex intuitu mercedis aeternae argumentis scholasticis declaratur</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>426</folio>
+            <folio>427</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8cynk" alias="advdiu-l11c44">
+        <fileName filestem="advdiu-a8cynk"/>
+        <title>Caput 44</title>
+        <questionTitle>De mercenario beatitudinis amore</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>427</folio>
+            <folio>428</folio>
+            <folio>429</folio>
+            <folio>430</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+    </div>
+    <div id="advdiu-a8dho8" alias="advdiu-l12" type="liber12">
+      <head>Liber 12</head>
+      <questionTitle>De incertitudine praedestinationis et perseverantiae</questionTitle>
+      <item id="advdiu-a8e0ow" alias="advdiu-l12prae">
+        <fileName filestem="advdiu-a8e0ow"/>
+        <title>Praefatio</title>
+        <questionTitle/>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>431</folio>
+            <folio>432</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8e6mo" alias="advdiu-l12c1">
+        <fileName filestem="advdiu-a8e6mo"/>
+        <title>Caput 1</title>
+        <questionTitle>Compendiaria capitis 12 et 13 declaratio et errores in eis damnati</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>432</folio>
+            <folio>433</folio>
+            <folio>434</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8epzv" alias="advdiu-l12c2">
+        <fileName filestem="advdiu-a8epzv"/>
+        <title>Caput 2</title>
+        <questionTitle>Reprobos aliquos fuisse nonnumquam in gratia</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>434</folio>
+            <folio>435</folio>
+            <folio>436</folio>
+            <folio>437</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8fp1f" alias="advdiu-l12c3">
+        <fileName filestem="advdiu-a8fp1f"/>
+        <title>Caput 3</title>
+        <questionTitle>Praedestinati nonnulli fuerunt aliquando extra gratiam Dei</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>437</folio>
+            <folio>438</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8g920" alias="advdiu-l12c4">
+        <fileName filestem="advdiu-a8g920"/>
+        <title>Caput 4</title>
+        <questionTitle>Iusti possunt Dei gratiam amittere et iniusti eam recuperare</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>438</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8htq7" alias="advdiu-l12c5">
+        <fileName filestem="advdiu-a8htq7"/>
+        <title>Caput 5</title>
+        <questionTitle>Praedestinati possunt esse extra gratiam Dei</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>438</folio>
+            <folio>439</folio>
+            <folio>440</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8jd2e" alias="advdiu-l12c6">
+        <fileName filestem="advdiu-a8jd2e"/>
+        <title>Caput 6</title>
+        <questionTitle>Adulti etiam sub lege gratiae iustificati amittere possunt iustificationem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>440</folio>
+            <folio>441</folio>
+            <folio>442</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8k805" alias="advdiu-l12c7">
+        <fileName filestem="advdiu-a8k805"/>
+        <title>Caput 7</title>
+        <questionTitle>De consensu doctorum et Ecclesiae totius in Iovinianum et Wiclefum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>442</folio>
+            <folio>443</folio>
+            <folio>444</folio>
+            <folio>445</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8l6vz" alias="advdiu-l12c8">
+        <fileName filestem="advdiu-a8l6vz"/>
+        <title>Caput 8</title>
+        <questionTitle>De verbis Ioannis quae videntur Ioviniano favere</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>445</folio>
+            <folio>446</folio>
+            <folio>447</folio>
+            <folio>448</folio>
+            <folio>449</folio>
+            <folio>450</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8lxhh" alias="advdiu-l12c9">
+        <fileName filestem="advdiu-a8lxhh"/>
+        <title>Caput 9</title>
+        <questionTitle>Non repugnat praedestinatio inimicitiae ad tempus, neque gratiae temporariae reprobatio</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>450</folio>
+            <folio>451</folio>
+            <folio>452</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8mtqm" alias="advdiu-l12c10">
+        <fileName filestem="advdiu-a8mtqm"/>
+        <title>Caput 10</title>
+        <questionTitle>Nemini posse suam ipsius praedestinationem seu perseverantiam constare nisi per divinam revelationem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>452</folio>
+            <folio>453</folio>
+            <folio>454</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8o834" alias="advdiu-l12c11">
+        <fileName filestem="advdiu-a8o834"/>
+        <title>Caput 11</title>
+        <questionTitle>Quod aliquibus certa sua ipsorum praedestinatio fuerit ex divina revelatione</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>455</folio>
+            <folio>456</folio>
+            <folio>457</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8pz33" alias="advdiu-l12c12">
+        <fileName filestem="advdiu-a8pz33"/>
+        <title>Caput 12</title>
+        <questionTitle>Ex beatitudinibus evangelicis probabilis potest colligi nostrae et aliorum praedestinationis seu perseverantiae opinio</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>457</folio>
+            <folio>458</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8qtm6" alias="advdiu-l12c13">
+        <fileName filestem="advdiu-a8qtm6"/>
+        <title>Caput 13</title>
+        <questionTitle>Humilitas praecipuum est praedestinationis signum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>458</folio>
+            <folio>459</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8r35c" alias="advdiu-l12c14">
+        <fileName filestem="advdiu-a8r35c"/>
+        <title>Caput 14</title>
+        <questionTitle>Mitem esse praedestinationis signum est</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>459</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8rnbz" alias="advdiu-l12c15">
+        <fileName filestem="advdiu-a8rnbz"/>
+        <title>Caput 15</title>
+        <questionTitle>Lacrimae piae signum sunt praedestinationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>459</folio>
+            <folio>460</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8ssey" alias="advdiu-l12c16">
+        <fileName filestem="advdiu-a8ssey"/>
+        <title>Caput 16</title>
+        <questionTitle>Esuries et sitis verbi divini, profectus iustitiae et caelestis beatitudinis signa sunt praedestinationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>460</folio>
+            <folio>461</folio>
+            <folio>462</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8tnlr" alias="advdiu-l12c17">
+        <fileName filestem="advdiu-a8tnlr"/>
+        <title>Caput 17</title>
+        <questionTitle>Misericordia in proximos signum est aeternae praedestinationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>462</folio>
+            <folio>463</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8vbhy" alias="advdiu-l12c18">
+        <fileName filestem="advdiu-a8vbhy"/>
+        <title>Caput 18</title>
+        <questionTitle>Munditia cordis signum est divinae praedestinationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>463</folio>
+            <folio>464</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8ws07" alias="advdiu-l12c19">
+        <fileName filestem="advdiu-a8ws07"/>
+        <title>Caput 19</title>
+        <questionTitle>Studium pacis signum est praedestinationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>465</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8xhh8" alias="advdiu-l12c20">
+        <fileName filestem="advdiu-a8xhh8"/>
+        <title>Caput 20</title>
+        <questionTitle>Patientia in tribulationibus maximum praedestinationis signum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>465</folio>
+            <folio>466</folio>
+            <folio>467</folio>
+            <folio>468</folio>
+            <folio>469</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8ymjc" alias="advdiu-l12c21">
+        <fileName filestem="advdiu-a8ymjc"/>
+        <title>Caput 21</title>
+        <questionTitle>De necessitate divinae gratiae ad perseverandum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>469</folio>
+            <folio>470</folio>
+            <folio>471</folio>
+            <folio>472</folio>
+            <folio>473</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8z4bf" alias="advdiu-l12c22">
+        <fileName filestem="advdiu-a8z4bf"/>
+        <title>Caput 22</title>
+        <questionTitle>De consensu totius Ecclesiae in necessitate gratiae ad perseverandum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>473</folio>
+            <folio>474</folio>
+            <folio>475</folio>
+            <folio>476</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a8zswg" alias="advdiu-l12c23">
+        <fileName filestem="advdiu-a8zswg"/>
+        <title>Caput 23</title>
+        <questionTitle>De argumentis contra necessitatem gratiae ad perseverandum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>476</folio>
+            <folio>477</folio>
+            <folio>478</folio>
+            <folio>479</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a91ei9" alias="advdiu-l12c24">
+        <fileName filestem="advdiu-a91ei9"/>
+        <title>Caput 24</title>
+        <questionTitle>De necessariis ex parte nostra ad obtinendum et promerendum perseverantiam</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>479</folio>
+            <folio>480</folio>
+            <folio>481</folio>
+            <folio>482</folio>
+            <folio>483</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+    </div>
+    <div id="advdiu-a925do" alias="advdiu-l13" type="liber13">
+      <head>Liber 13</head>
+      <questionTitle>De lapsis et eorum reparatione</questionTitle>
+      <item id="advdiu-a92w93" alias="advdiu-l13prae">
+        <fileName filestem="advdiu-a92w93"/>
+        <title>Praefatio</title>
+        <questionTitle/>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>484</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a937q7" alias="advdiu-l13c1">
+        <fileName filestem="advdiu-a937q7"/>
+        <title>Caput 1</title>
+        <questionTitle>Quid summatim contineat capitulum statim praemissum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>485</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a943ns" alias="advdiu-l13c2">
+        <fileName filestem="advdiu-a943ns"/>
+        <title>Caput 2</title>
+        <questionTitle>De variis erroribus possibilitati reparationis lapsi adversantibus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>485</folio>
+            <folio>486</folio>
+            <folio>487</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a95g15" alias="advdiu-l13c3">
+        <fileName filestem="advdiu-a95g15"/>
+        <title>Caput 3</title>
+        <questionTitle>De Christi verbis pro reparatione lapsi</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>488</folio>
+            <folio>489</folio>
+            <folio>490</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a96vy5" alias="advdiu-l13c4">
+        <fileName filestem="advdiu-a96vy5"/>
+        <title>Caput 4</title>
+        <questionTitle>De testimoniis Apostolorum pro reparatione lapsi</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>490</folio>
+            <folio>491</folio>
+            <folio>492</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a981w6" alias="advdiu-l13c5">
+        <fileName filestem="advdiu-a981w6"/>
+        <title>Caput 5</title>
+        <questionTitle>De sententiis et exemplis Veteris Testamenti pro reparatione lapsi</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>493</folio>
+            <folio>494</folio>
+            <folio>495</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a99bsk" alias="advdiu-l13c6">
+        <fileName filestem="advdiu-a99bsk"/>
+        <title>Caput 6</title>
+        <questionTitle>Ex consensu totius Ecclesiae possibilitas reparationis lapsi firmatur</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>495</folio>
+            <folio>496</folio>
+            <folio>497</folio>
+            <folio>498</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9avaf" alias="advdiu-l13c7">
+        <fileName filestem="advdiu-a9avaf"/>
+        <title>Caput 7</title>
+        <questionTitle>Quod lapsi reparari queunt argumentis scholasticis firmatur</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>498</folio>
+            <folio>499</folio>
+            <folio>500</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9bpz1" alias="advdiu-l13c8">
+        <fileName filestem="advdiu-a9bpz1"/>
+        <title>Caput 8</title>
+        <questionTitle>De comminatione Christi contra negantes ipsum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>500</folio>
+            <folio>501</folio>
+            <folio>502</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9dflr" alias="advdiu-l13c9">
+        <fileName filestem="advdiu-a9dflr"/>
+        <title>Caput 9</title>
+        <questionTitle>De peccato in Spiritum Sanctum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>502</folio>
+            <folio>503</folio>
+            <folio>504</folio>
+            <folio>505</folio>
+            <folio>506</folio>
+            <folio>507</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9dlag" alias="advdiu-l13c10">
+        <fileName filestem="advdiu-a9dlag"/>
+        <title>Caput 10</title>
+        <questionTitle>De verbis Pauli in speciem contra lapsi reparationem pugnantibus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>507</folio>
+            <folio>508</folio>
+            <folio>509</folio>
+            <folio>510</folio>
+            <folio>511</folio>
+            <folio>512</folio>
+            <folio>513</folio>
+            <folio>514</folio>
+            <folio>515</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9etyo" alias="advdiu-l13c11">
+        <fileName filestem="advdiu-a9etyo"/>
+        <title>Caput 11</title>
+        <questionTitle>De incredulitate quorundam Iudaeorum et de peccato ad mortem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>515</folio>
+            <folio>516</folio>
+            <folio>517</folio>
+            <folio>518</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9fump" alias="advdiu-l13c12">
+        <fileName filestem="advdiu-a9fump"/>
+        <title>Caput 12</title>
+        <questionTitle>De quibusdam ex Veteri Testamento quae adversari videntur reparationi lapsi</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>518</folio>
+            <folio>519</folio>
+            <folio>520</folio>
+            <folio>521</folio>
+            <folio>522</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9gya9" alias="advdiu-l13c13">
+        <fileName filestem="advdiu-a9gya9"/>
+        <title>Caput 13</title>
+        <questionTitle>Unde quibusdam peccatoribus difficillimum sit, et aliquo modo impossibile, a suis peccatis resurgere</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>522</folio>
+            <folio>523</folio>
+            <folio>524</folio>
+            <folio>525</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9hwka" alias="advdiu-l13c14">
+        <fileName filestem="advdiu-a9hwka"/>
+        <title>Caput 14</title>
+        <questionTitle>Christus auctor et institutor sacramenti poenitentiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>525</folio>
+            <folio>526</folio>
+            <folio>527</folio>
+            <folio>528</folio>
+            <folio>529</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9i8ex" alias="advdiu-l13c15">
+        <fileName filestem="advdiu-a9i8ex"/>
+        <title>Caput 15</title>
+        <questionTitle>De quinque partibus sacramenti poenitentiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>529</folio>
+            <folio>530</folio>
+            <folio>531</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9iqql" alias="advdiu-l13c16">
+        <fileName filestem="advdiu-a9iqql"/>
+        <title>Caput 16</title>
+        <questionTitle>De cessatione a peccatis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>531</folio>
+            <folio>532</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9k9lb" alias="advdiu-l13c17">
+        <fileName filestem="advdiu-a9k9lb"/>
+        <title>Caput 17</title>
+        <questionTitle>De detestatione peccatorum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>532</folio>
+            <folio>533</folio>
+            <folio>534</folio>
+            <folio>535</folio>
+            <folio>536</folio>
+            <folio>537</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9lfd3" alias="advdiu-l13c18">
+        <fileName filestem="advdiu-a9lfd3"/>
+        <title>Caput 18</title>
+        <questionTitle>Respondetur quibusdam quae Luthero videntur in speciem favere</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>537</folio>
+            <folio>538</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9mtmm" alias="advdiu-l13c19">
+        <fileName filestem="advdiu-a9mtmm"/>
+        <title>Caput 19</title>
+        <questionTitle>Detestatio peccatorum in praecepto est omnibus mortali peccato obnoxiis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>538</folio>
+            <folio>539</folio>
+            <folio>540</folio>
+            <folio>541</folio>
+            <folio>542</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9myxb" alias="advdiu-l13c20">
+        <fileName filestem="advdiu-a9myxb"/>
+        <title>Caput 20</title>
+        <questionTitle>De argumentis contra praeceptum poenitentiae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>542</folio>
+            <folio>543</folio>
+            <folio>544</folio>
+            <folio>545</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9ogs6" alias="advdiu-l13c21">
+        <fileName filestem="advdiu-a9ogs6"/>
+        <title>Caput 21</title>
+        <questionTitle>Non semper ad lapsi reparationem necessarium est propositum formale cavendi peccata</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>545</folio>
+            <folio>546</folio>
+            <folio>547</folio>
+            <folio>548</folio>
+            <folio>549</folio>
+            <folio>550</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9omyj" alias="advdiu-l13c22">
+        <fileName filestem="advdiu-a9omyj"/>
+        <title>Caput 22</title>
+        <questionTitle>Diluuntur quae praesentiam propositi cavendi ad reparationem lapsi requirunt</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>550</folio>
+            <folio>551</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9p4pt" alias="advdiu-l13c23">
+        <fileName filestem="advdiu-a9p4pt"/>
+        <title>Caput 23</title>
+        <questionTitle>Nulla temporis mora necessaria est ad poenitentiam</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>551</folio>
+            <folio>552</folio>
+            <folio>553</folio>
+            <folio>554</folio>
+            <folio>555</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9qcix" alias="advdiu-l13c24">
+        <fileName filestem="advdiu-a9qcix"/>
+        <title>Caput 24</title>
+        <questionTitle>Quantumcumque remissa detestatio peccatorum reparare potest lapsos</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>556</folio>
+            <folio>557</folio>
+            <folio>558</folio>
+            <folio>559</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9sauo" alias="advdiu-l13c25">
+        <fileName filestem="advdiu-a9sauo"/>
+        <title>Caput 25</title>
+        <questionTitle>De perfecta peccatorum detestatione</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>559</folio>
+            <folio>560</folio>
+            <folio>561</folio>
+            <folio>562</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9shco" alias="advdiu-l13c26">
+        <fileName filestem="advdiu-a9shco"/>
+        <title>Caput 26</title>
+        <questionTitle>Ignorantibus probabiliter quantam Deus requirit poenitentiam sufficit ad gratiam momentanea et remississima</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>562</folio>
+            <folio>563</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9sy6j" alias="advdiu-l13c27">
+        <fileName filestem="advdiu-a9sy6j"/>
+        <title>Caput 27</title>
+        <questionTitle>De sacramentali peccatorum confessione</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>563</folio>
+            <folio>564</folio>
+            <folio>565</folio>
+            <folio>566</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9umxx" alias="advdiu-l13c28">
+        <fileName filestem="advdiu-a9umxx"/>
+        <title>Caput 28</title>
+        <questionTitle>Confessio consueta in Ecclesia est de iure divino</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>566</folio>
+            <folio>567</folio>
+            <folio>568</folio>
+            <folio>569</folio>
+            <folio>570</folio>
+            <folio>571</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9wals" alias="advdiu-l13c29">
+        <fileName filestem="advdiu-a9wals"/>
+        <title>Caput 29</title>
+        <questionTitle>Antiquitas, utilitas et necessitas confessionis sacramentalis ex Ecclesiae et doctorum ipsius consensu</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>571</folio>
+            <folio>572</folio>
+            <folio>573</folio>
+            <folio>574</folio>
+            <folio>575</folio>
+            <folio>576</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9xobu" alias="advdiu-l13c30">
+        <fileName filestem="advdiu-a9xobu"/>
+        <title>Caput 30</title>
+        <questionTitle>Confessio venialium utilis est et sacramentalis, sed nemini necessaria</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>576</folio>
+            <folio>577</folio>
+            <folio>578</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-a9yjnn" alias="advdiu-l13c31">
+        <fileName filestem="advdiu-a9yjnn"/>
+        <title>Caput 31</title>
+        <questionTitle>De necessitate confitendi omnia mortalia</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>578</folio>
+            <folio>579</folio>
+            <folio>580</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aa0cky" alias="advdiu-l13c32">
+        <fileName filestem="advdiu-aa0cky"/>
+        <title>Caput 32</title>
+        <questionTitle>De absolutione sacerdotali et de tribus contra ipsam erroribus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>580</folio>
+            <folio>581</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aa180u" alias="advdiu-l13c33">
+        <fileName filestem="advdiu-aa180u"/>
+        <title>Caput 33</title>
+        <questionTitle>Per absolutionem sacerdotalem confertur nonnumquam prima gratia peccatoribus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>581</folio>
+            <folio>582</folio>
+            <folio>583</folio>
+            <folio>584</folio>
+            <folio>585</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aa1l0b" alias="advdiu-l13c34">
+        <fileName filestem="advdiu-aa1l0b"/>
+        <title>Caput 34</title>
+        <questionTitle>De argumentis contra virtutem absolutionis ad conferendam primam gratiam</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>585</folio>
+            <folio>586</folio>
+            <folio>587</folio>
+            <folio>588</folio>
+            <folio>589</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aa2y6b" alias="advdiu-l13c35">
+        <fileName filestem="advdiu-aa2y6b"/>
+        <title>Caput 35</title>
+        <questionTitle>Ante absolutionem sacerdotalem et simul omnino cum culpa deletur reatus poenae aeternae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>589</folio>
+            <folio>590</folio>
+            <folio>591</folio>
+            <folio>592</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aa3vq0" alias="advdiu-l13c36">
+        <fileName filestem="advdiu-aa3vq0"/>
+        <title>Caput 36</title>
+        <questionTitle>De satisfactione poenitentiali</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>592</folio>
+            <folio>593</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aa4rpj" alias="advdiu-l13c37">
+        <fileName filestem="advdiu-aa4rpj"/>
+        <title>Caput 37</title>
+        <questionTitle>De necessitate satisfactionis ex utriusque Testamenti pagina</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>593</folio>
+            <folio>594</folio>
+            <folio>595</folio>
+            <folio>596</folio>
+            <folio>597</folio>
+            <folio>598</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aa5u4n" alias="advdiu-l13c38">
+        <fileName filestem="advdiu-aa5u4n"/>
+        <title>Caput 38</title>
+        <questionTitle>De consensu patrum et totius Ecclesiae ac luminis naturalis in necessitatem satisfactionis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>598</folio>
+            <folio>599</folio>
+            <folio>600</folio>
+            <folio>601</folio>
+            <folio>602</folio>
+            <folio>603</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aa73fe" alias="advdiu-l13c39">
+        <fileName filestem="advdiu-aa73fe"/>
+        <title>Caput 39</title>
+        <questionTitle>De argumentis contra necessitatem satisfactionis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>603</folio>
+            <folio>604</folio>
+            <folio>605</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+    </div>
+    <div id="advdiu-aa7l3s" alias="advdiu-l14" type="liber14">
+      <head>Liber 14</head>
+      <questionTitle>De mortali peccato et veniali</questionTitle>
+      <item id="advdiu-aa82s6" alias="advdiu-l14prae">
+        <fileName filestem="advdiu-aa82s6"/>
+        <title>Praefatio</title>
+        <questionTitle/>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>606</folio>
+            <folio>607</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aa9sno" alias="advdiu-l14c1">
+        <fileName filestem="advdiu-aa9sno"/>
+        <title>Caput 1</title>
+        <questionTitle>Brevis quaedam summa sententiae patrum et errores in ea damnati</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>607</folio>
+            <folio>608</folio>
+            <folio>609</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aabezf" alias="advdiu-l14c2">
+        <fileName filestem="advdiu-aabezf"/>
+        <title>Caput 2</title>
+        <questionTitle>De variis peccati mortalis et venialis acceptionibus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>609</folio>
+            <folio>610</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aad2uw" alias="advdiu-l14c3">
+        <fileName filestem="advdiu-aad2uw"/>
+        <title>Caput 3</title>
+        <questionTitle>De ineptis haereticorum sententiis contra traditam rationem distinguendi venialia a mortalibus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>610</folio>
+            <folio>611</folio>
+            <folio>612</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aaeboj" alias="advdiu-l14c4">
+        <fileName filestem="advdiu-aaeboj"/>
+        <title>Caput 4</title>
+        <questionTitle>Firmatur ex Scripturis via tradita a patribus distinguendi venialia a mortalibus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>612</folio>
+            <folio>613</folio>
+            <folio>614</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aag0zh" alias="advdiu-l14c5">
+        <fileName filestem="advdiu-aag0zh"/>
+        <title>Caput 5</title>
+        <questionTitle>De venialium et mortalium distinctione ex auctoritate Ecclesiae et ipsius doctorum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>615</folio>
+            <folio>616</folio>
+            <folio>617</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aahjm2" alias="advdiu-l14c6">
+        <fileName filestem="advdiu-aahjm2"/>
+        <title>Caput 6</title>
+        <questionTitle>De errore asserentium unum mortale ad condemnationem aeternam non sufficere</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>617</folio>
+            <folio>618</folio>
+            <folio>619</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aaj741" alias="advdiu-l14c7">
+        <fileName filestem="advdiu-aaj741"/>
+        <title>Caput 7</title>
+        <questionTitle>Non sola incredulitate amittitur gratia, neque sola ipsa est peccatum mortale</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>619</folio>
+            <folio>620</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aakats" alias="advdiu-l14c8">
+        <fileName filestem="advdiu-aakats"/>
+        <title>Caput 8</title>
+        <questionTitle>Fides non amittitur quovis peccato mortali</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>620</folio>
+            <folio>621</folio>
+            <folio>622</folio>
+            <folio>623</folio>
+            <folio>624</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aal01f" alias="advdiu-l14c9">
+        <fileName filestem="advdiu-aal01f"/>
+        <title>Caput 9</title>
+        <questionTitle>Fidem manere in peccatoribus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>624</folio>
+            <folio>625</folio>
+            <folio>626</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aalw7r" alias="advdiu-l14c10">
+        <fileName filestem="advdiu-aalw7r"/>
+        <title>Caput 10</title>
+        <questionTitle>De argumentis asserentium fidem non manere in peccatoribus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>626</folio>
+            <folio>627</folio>
+            <folio>628</folio>
+            <folio>629</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aanczg" alias="advdiu-l14c11">
+        <fileName filestem="advdiu-aanczg"/>
+        <title>Caput 11</title>
+        <questionTitle>Venialia, quantumcumque multiplicentur, numquam aequari vel minimo mortali</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>629</folio>
+            <folio>630</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aaosit" alias="advdiu-l14c12">
+        <fileName filestem="advdiu-aaosit"/>
+        <title>Caput 12</title>
+        <questionTitle>De triplici via dignoscendi venialia a mortalibus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>630</folio>
+            <folio>631</folio>
+            <folio>632</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aap47z" alias="advdiu-l14c13">
+        <fileName filestem="advdiu-aap47z"/>
+        <title>Caput 13</title>
+        <questionTitle>Venialia peccata et simpliciter peccata sunt et contra mandata, imperfecte tamen</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>632</folio>
+            <folio>633</folio>
+            <folio>634</folio>
+            <folio>635</folio>
+            <folio>636</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aaq81i" alias="advdiu-l14c14">
+        <fileName filestem="advdiu-aaq81i"/>
+        <title>Caput 14</title>
+        <questionTitle>Non omnia opera nostra mereri poenas aeternas, si remota misericordia iudicentur</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>636</folio>
+            <folio>637</folio>
+            <folio>638</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aas3mx" alias="advdiu-l14c15">
+        <fileName filestem="advdiu-aas3mx"/>
+        <title>Caput 15</title>
+        <questionTitle>Venialia peccata natura sua differunt a mortalibus, nec digna sunt aeternis poenis, etiamsi remota misericordia iudicentur</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>638</folio>
+            <folio>639</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aat1nm" alias="advdiu-l14c16">
+        <fileName filestem="advdiu-aat1nm"/>
+        <title>Caput 16</title>
+        <questionTitle>De argumentis contra differentiam ex natura rei venialium a mortalibus</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>639</folio>
+            <folio>640</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aatrz3" alias="advdiu-l14c17">
+        <fileName filestem="advdiu-aatrz3"/>
+        <title>Caput 17</title>
+        <questionTitle>Nullus sanctorum, excepta Deipara Virgine, omnia vitavit peccata</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>640</folio>
+            <folio>641</folio>
+            <folio>642</folio>
+            <folio>643</folio>
+            <folio>644</folio>
+            <folio>645</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aavl1d" alias="advdiu-l14c18">
+        <fileName filestem="advdiu-aavl1d"/>
+        <title>Caput 18</title>
+        <questionTitle>Beatissima Dei Mater ne minimum quidem umquam admisit peccatum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>645</folio>
+            <folio>646</folio>
+            <folio>647</folio>
+            <folio>648</folio>
+            <folio>649</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aaxkbm" alias="advdiu-l14c19">
+        <fileName filestem="advdiu-aaxkbm"/>
+        <title>Caput 19</title>
+        <questionTitle>Posse iustos quovis temporis momento et singula et omnia venialia vitare</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>649</folio>
+            <folio>650</folio>
+            <folio>651</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aazgpd" alias="advdiu-l14c20">
+        <fileName filestem="advdiu-aazgpd"/>
+        <title>Caput 20</title>
+        <questionTitle>Impossibile nobis est moraliter vitare tota vita omnia venialia</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>651</folio>
+            <folio>652</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aazr04" alias="advdiu-l14c21">
+        <fileName filestem="advdiu-aazr04"/>
+        <title>Caput 21</title>
+        <questionTitle>Possunt iusti per Dei gratiam etiam tota vita omnia venialia vitare</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>652</folio>
+            <folio>653</folio>
+            <folio>654</folio>
+            <folio>655</folio>
+            <folio>656</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-ab0c6t" alias="advdiu-l14c22">
+        <fileName filestem="advdiu-ab0c6t"/>
+        <title>Caput 22</title>
+        <questionTitle>Sententia Hieronymi de potestate vitandi omnia venialia</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>656</folio>
+            <folio>657</folio>
+            <folio>658</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-ab0sqh" alias="advdiu-l14c23">
+        <fileName filestem="advdiu-ab0sqh"/>
+        <title>Caput 23</title>
+        <questionTitle>De argumentis quae ex Hieronymo possunt colligi contra potentiam vitandi omnia peccata</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>658</folio>
+            <folio>659</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-ab16mv" alias="advdiu-l14c24">
+        <fileName filestem="advdiu-ab16mv"/>
+        <title>Caput 24</title>
+        <questionTitle>De sententia et argumentis Calvini contra potestatem implendi legem Dei per gratiam</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>660</folio>
+            <folio>661</folio>
+            <folio>662</folio>
+            <folio>663</folio>
+            <folio>664</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-ab2dyl" alias="advdiu-l14c25">
+        <fileName filestem="advdiu-ab2dyl"/>
+        <title>Caput 25</title>
+        <questionTitle>De germana canonis 23 expositione</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>664</folio>
+            <folio>665</folio>
+            <folio>666</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+    </div>
+    <div id="advdiu-ab2ugl" alias="advdiu-l15" type="liber15">
+      <head>Liber 15</head>
+      <questionTitle>De vera et ficta iustitiae Christi imputatione</questionTitle>
+      <item id="advdiu-ab3ayl" alias="advdiu-l15prae">
+        <fileName filestem="advdiu-ab3ayl"/>
+        <title>Praefatio</title>
+        <questionTitle/>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>667</folio>
+            <folio>668</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-ab4adm" alias="advdiu-l15c1">
+        <fileName filestem="advdiu-ab4adm"/>
+        <title>Caput 1</title>
+        <questionTitle>Compendium sententiae capitis 16 cum erroribus in eo damnatis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>668</folio>
+            <folio>669</folio>
+            <folio>670</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-ab5308" alias="advdiu-l15c2">
+        <fileName filestem="advdiu-ab5308"/>
+        <title>Caput 2</title>
+        <questionTitle>De abusibus verbi imputationis ac legitimo usu ipsius</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>670</folio>
+            <folio>671</folio>
+            <folio>672</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-ab612d" alias="advdiu-l15c3">
+        <fileName filestem="advdiu-ab612d"/>
+        <title>Caput 3</title>
+        <questionTitle>Nulli imputatur iustitia Christi ad primam iustificationem sine baptismo in re vel in voto</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>672</folio>
+            <folio>673</folio>
+            <folio>674</folio>
+            <folio>675</folio>
+            <folio>676</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-ab6nlc" alias="advdiu-l15c4">
+        <fileName filestem="advdiu-ab6nlc"/>
+        <title>Caput 4</title>
+        <questionTitle>Quatenus iustitia Christi peccatoribus imputetur</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>676</folio>
+            <folio>677</folio>
+            <folio>678</folio>
+            <folio>679</folio>
+            <folio>680</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-ab8edq" alias="advdiu-l15c5">
+        <fileName filestem="advdiu-ab8edq"/>
+        <title>Caput 5</title>
+        <questionTitle>Ad quae imputatur iustitia Christi in ipso momento iustificationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>680</folio>
+            <folio>681</folio>
+            <folio>682</folio>
+            <folio>683</folio>
+            <folio>684</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-ab8zkd" alias="advdiu-l15c6">
+        <fileName filestem="advdiu-ab8zkd"/>
+        <title>Caput 6</title>
+        <questionTitle>De faciendis a peccatoribus ut ad eorum iustificationem imputetur iustitia Christi</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>684</folio>
+            <folio>685</folio>
+            <folio>686</folio>
+            <folio>687</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-ab9utu" alias="advdiu-l15c7">
+        <fileName filestem="advdiu-ab9utu"/>
+        <title>Caput 7</title>
+        <questionTitle>Non omnis nova applicatio iustitiae Christi requirit novam imputationem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>687</folio>
+            <folio>688</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aba2hy" alias="advdiu-l15c8">
+        <fileName filestem="advdiu-aba2hy"/>
+        <title>Caput 8</title>
+        <questionTitle>De necessitate novae imputationis iustitiae Christi ad perseverandum in iustitia</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>688</folio>
+            <folio>689</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-aban93" alias="advdiu-l15c9">
+        <fileName filestem="advdiu-aban93"/>
+        <title>Caput 9</title>
+        <questionTitle>Necessaria est nova iustitiae Christi imputatio ad proficiendum in iustitia</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>689</folio>
+            <folio>690</folio>
+            <folio>691</folio>
+            <folio>692</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-abbw2r" alias="advdiu-l15c10">
+        <fileName filestem="advdiu-abbw2r"/>
+        <title>Caput 10</title>
+        <questionTitle>Quomodo sit necessaria nova imputatio ad remissionem venialium et poenarum temporalium</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>692</folio>
+            <folio>693</folio>
+            <folio>694</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-abcgly" alias="advdiu-l15c11">
+        <fileName filestem="advdiu-abcgly"/>
+        <title>Caput 11</title>
+        <questionTitle>De duplici sententia circa necessitatem novae imputationis iustitiae Christi ad consequendum beatitudinem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>694</folio>
+            <folio>695</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-abeepb" alias="advdiu-l15c12">
+        <fileName filestem="advdiu-abeepb"/>
+        <title>Caput 12</title>
+        <questionTitle>De iustitia quae a nobis exigitur ad consecutionem beatitudinis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>695</folio>
+            <folio>696</folio>
+            <folio>697</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-abep3g" alias="advdiu-l15c13">
+        <fileName filestem="advdiu-abep3g"/>
+        <title>Caput 13</title>
+        <questionTitle>De causis propter quas iusti Dei iudicium semper formidarunt</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>697</folio>
+            <folio>698</folio>
+            <folio>699</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-abf8qo" alias="advdiu-l15c14">
+        <fileName filestem="advdiu-abf8qo"/>
+        <title>Caput 14</title>
+        <questionTitle>De iustitia quae sufficit ad consecutionem beatitudinis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>699</folio>
+            <folio>700</folio>
+            <folio>701</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-abg0px" alias="advdiu-l15c15">
+        <fileName filestem="advdiu-abg0px"/>
+        <title>Caput 15</title>
+        <questionTitle>Vel inutilem esse, vel periculosam et multorum errorum inductivam, novam istam iustitiae Christi imputationem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>701</folio>
+            <folio>702</folio>
+            <folio>703</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-abgvhw" alias="advdiu-l15c16">
+        <fileName filestem="advdiu-abgvhw"/>
+        <title>Caput 16</title>
+        <questionTitle>Ex meritis iustorum et promissionibus vitae aeternae ostenditur superfluitas fictitiae imputationis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>703</folio>
+            <folio>704</folio>
+            <folio>705</folio>
+            <folio>706</folio>
+            <folio>707</folio>
+            <folio>708</folio>
+            <folio>709</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-abhlzo" alias="advdiu-l15c17">
+        <fileName filestem="advdiu-abhlzo"/>
+        <title>Caput 17</title>
+        <questionTitle>Definitio Ecclesiae contra impugnatam fictam iustitiae Christi imputationem</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>709</folio>
+            <folio>710</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-abj360" alias="advdiu-l15c18">
+        <fileName filestem="advdiu-abj360"/>
+        <title>Caput 18</title>
+        <questionTitle>De fiducia in solo Deo et iustitia Christi</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>710</folio>
+            <folio>711</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-abjjjc" alias="advdiu-l15c19">
+        <fileName filestem="advdiu-abjjjc"/>
+        <title>Caput 19</title>
+        <questionTitle>De timore iustorum in morte</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>711</folio>
+            <folio>712</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-ablcy9" alias="advdiu-l15c20">
+        <fileName filestem="advdiu-ablcy9"/>
+        <title>Caput 20</title>
+        <questionTitle>De imperfectione iustitiae nostrae</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>712</folio>
+            <folio>713</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-abn32v" alias="advdiu-l15c21">
+        <fileName filestem="advdiu-abn32v"/>
+        <title>Caput 21</title>
+        <questionTitle>De testimoniis Augustini contra potestatem implendi in hac vita praeceptum diligendi Deum</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>713</folio>
+            <folio>714</folio>
+            <folio>715</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-abnt5l" alias="advdiu-l15c22">
+        <fileName filestem="advdiu-abnt5l"/>
+        <title>Caput 22</title>
+        <questionTitle>De necessitate novae Dei misericordiae et novae applicationis iustitiae Christi ad consecutionem beatitudinis</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>715</folio>
+            <folio>716</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+      <item id="advdiu-abpcdn" alias="advdiu-l15c23">
+        <fileName filestem="advdiu-abpcdn"/>
+        <title>Caput 23</title>
+        <questionTitle>Responsio ad tres potissimum calumnias Calvini contra universos canones</questionTitle>
+        <hasWitnesses>
+          <witness ref="#cod-v72idu">
+            <folio>718</folio>
+            <folio>719</folio>
+            <folio>720</folio>
+          </witness>
+        </hasWitnesses>
+      </item>
+    </div>
+  </div>
+</listofFileNames>
